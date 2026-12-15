@@ -1,0 +1,2394 @@
+{
+  "run_id": "6da86cd24248",
+  "month": "2027-01",
+  "status": "needs_review",
+  "stage": "",
+  "photo_dir": "C:\\Users\\dani_\\Desktop\\chateau-social\\test_photos",
+  "created_at": "2026-12-14T22:14:42+00:00",
+  "finished_at": "2026-12-14T22:15:24+00:00",
+  "analysis": {
+    "run_id": "6da86cd24248",
+    "total": 45,
+    "passed_quality": 33,
+    "sent_to_vision": 33,
+    "candidates": 17,
+    "vision_calls": 0,
+    "cache_hits": 33,
+    "photos": [
+      {
+        "photo_id": "p06",
+        "filename": "dinesh-ramaswamy-p-sEkj6-hAM-unsplash.jpg",
+        "quality": {
+          "photo_id": "p06",
+          "filename": "dinesh-ramaswamy-p-sEkj6-hAM-unsplash.jpg",
+          "sha256": "16d18454565bc60781318787cac893e9081743d8ccc4c45ff0031058869e6f8c",
+          "valid": true,
+          "width": 4368,
+          "height": 2912,
+          "sharpness": 3393.0,
+          "brightness": 53.6,
+          "dark_pct": 11.6,
+          "bright_pct": 0.6,
+          "quality_score": 99.6,
+          "dhash": "d0789286c6c891e1",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p06",
+          "is_restaurant_content": true,
+          "category": "interior",
+          "description": "An upscale restaurant interior featuring a sleek dark bar counter, stylish lighting fixtures, and a view into the open kitchen with a fire.",
+          "dish_guess": null,
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 9.0,
+          "brand_fit": 9.5,
+          "mood": "moody elegant warm",
+          "dominant_colors": [
+            "black",
+            "gold",
+            "grey",
+            "white"
+          ],
+          "issues": [],
+          "confidence": 1.0
+        },
+        "final_score": 94.6,
+        "status": "candidate",
+        "reject_reason": null,
+        "review_flags": []
+      },
+      {
+        "photo_id": "p25",
+        "filename": "jay-wennington-N_Y88TWmGwA-unsplash.jpg",
+        "quality": {
+          "photo_id": "p25",
+          "filename": "jay-wennington-N_Y88TWmGwA-unsplash.jpg",
+          "sha256": "5c49091eece19fcb3d585c4377e4b0dda3f4615f38771779f67ff72970ee99f1",
+          "valid": true,
+          "width": 4402,
+          "height": 2935,
+          "sharpness": 804.5,
+          "brightness": 117.8,
+          "dark_pct": 4.9,
+          "bright_pct": 1.2,
+          "quality_score": 99.3,
+          "dhash": "145cd251ed704666",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p25",
+          "is_restaurant_content": true,
+          "category": "dish",
+          "description": "A beautifully plated crudo dish sits on a candlelit restaurant table with wine glasses.",
+          "dish_guess": "sliced fish with greens and dark sauce",
+          "menu_match": "Sea Bass Crudo",
+          "menu_match_evidence": [
+            "thin translucent slices",
+            "green oil drops"
+          ],
+          "aesthetic_score": 9.0,
+          "brand_fit": 9.5,
+          "mood": "dark moody candlelit",
+          "dominant_colors": [
+            "brown",
+            "white",
+            "gold",
+            "green"
+          ],
+          "issues": [],
+          "confidence": 0.9
+        },
+        "final_score": 94.5,
+        "status": "candidate",
+        "reject_reason": null,
+        "review_flags": [
+          "menu match 'Sea Bass Crudo' - confirm before the caption names this dish"
+        ]
+      },
+      {
+        "photo_id": "p40",
+        "filename": "redcharlie-t-7KEq9M0b0-unsplash.jpg",
+        "quality": {
+          "photo_id": "p40",
+          "filename": "redcharlie-t-7KEq9M0b0-unsplash.jpg",
+          "sha256": "edd223c15de689a8285df060727ed1ffb6f55a692d60ee97c81fc8d1dca35348",
+          "valid": true,
+          "width": 3542,
+          "height": 4427,
+          "sharpness": 617.1,
+          "brightness": 70.4,
+          "dark_pct": 0.0,
+          "bright_pct": 2.8,
+          "quality_score": 98.3,
+          "dhash": "0020341e1e523149",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p40",
+          "is_restaurant_content": true,
+          "category": "chef_kitchen",
+          "description": "A chef in a white coat and grey apron plates a dish in a dimly lit kitchen.",
+          "dish_guess": null,
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 9.0,
+          "brand_fit": 9.5,
+          "mood": "dark moody focused",
+          "dominant_colors": [
+            "black",
+            "white",
+            "grey"
+          ],
+          "issues": [],
+          "confidence": 0.95
+        },
+        "final_score": 94.2,
+        "status": "candidate",
+        "reject_reason": null,
+        "review_flags": []
+      },
+      {
+        "photo_id": "p07",
+        "filename": "dmytro-vynohradov-Q3NB2bBslUQ-unsplash.jpg",
+        "quality": {
+          "photo_id": "p07",
+          "filename": "dmytro-vynohradov-Q3NB2bBslUQ-unsplash.jpg",
+          "sha256": "1fbeb85a29dd0a56ac4e916177dbd05effcb4b573208a05bf8862915c239ed69",
+          "valid": true,
+          "width": 4000,
+          "height": 6000,
+          "sharpness": 1012.7,
+          "brightness": 47.0,
+          "dark_pct": 41.8,
+          "bright_pct": 0.0,
+          "quality_score": 96.0,
+          "dhash": "82e2e2d096979965",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p07",
+          "is_restaurant_content": true,
+          "category": "guests_dining",
+          "description": "Multiple people are toasting with glasses of white wine at a dimly lit dining table with bread.",
+          "dish_guess": "white wine",
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 9.0,
+          "brand_fit": 9.5,
+          "mood": "dark celebratory intimate",
+          "dominant_colors": [
+            "black",
+            "white",
+            "brown",
+            "silver"
+          ],
+          "issues": [],
+          "confidence": 0.95
+        },
+        "final_score": 93.5,
+        "status": "candidate",
+        "reject_reason": null,
+        "review_flags": []
+      },
+      {
+        "photo_id": "p09",
+        "filename": "engin-akyurt-vUlsoVpTbZs-unsplash.jpg",
+        "quality": {
+          "photo_id": "p09",
+          "filename": "engin-akyurt-vUlsoVpTbZs-unsplash.jpg",
+          "sha256": "3047bb34dcd825f73ef8def06ec300898d9c190f3bb6b8b33f278578964dcb36",
+          "valid": true,
+          "width": 5919,
+          "height": 7892,
+          "sharpness": 513.9,
+          "brightness": 33.2,
+          "dark_pct": 47.5,
+          "bright_pct": 1.8,
+          "quality_score": 89.4,
+          "dhash": "8168e8e4e0e06030",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p09",
+          "is_restaurant_content": true,
+          "category": "chef_kitchen",
+          "description": "A chef cooking with high flames flambeing in a pan over a gas stove.",
+          "dish_guess": "flaming pan in kitchen",
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 9.0,
+          "brand_fit": 9.5,
+          "mood": "dramatic culinary action",
+          "dominant_colors": [
+            "black",
+            "orange",
+            "white",
+            "blue"
+          ],
+          "issues": [],
+          "confidence": 0.98
+        },
+        "final_score": 91.6,
+        "status": "candidate",
+        "reject_reason": null,
+        "review_flags": []
+      },
+      {
+        "photo_id": "p01",
+        "filename": "adrien-olichon-ZgREXhl8ER0-unsplash.jpg",
+        "quality": {
+          "photo_id": "p01",
+          "filename": "adrien-olichon-ZgREXhl8ER0-unsplash.jpg",
+          "sha256": "546c701aafb419ab9e3121a21f48cd9feab1613949e6ac5eae27fe13d7f4f4fc",
+          "valid": true,
+          "width": 4000,
+          "height": 6000,
+          "sharpness": 1714.5,
+          "brightness": 43.2,
+          "dark_pct": 0.2,
+          "bright_pct": 0.0,
+          "quality_score": 100.0,
+          "dhash": "40c4fc56c4f0f103",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p01",
+          "is_restaurant_content": true,
+          "category": "interior",
+          "description": "An upscale restaurant interior with warmly lit white-clothed tables and a bar in the background.",
+          "dish_guess": null,
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 8.0,
+          "brand_fit": 9.0,
+          "mood": "dark moody candlelit",
+          "dominant_colors": [
+            "brown",
+            "black",
+            "gold"
+          ],
+          "issues": [],
+          "confidence": 0.95
+        },
+        "final_score": 89.5,
+        "status": "candidate",
+        "reject_reason": null,
+        "review_flags": []
+      },
+      {
+        "photo_id": "p21",
+        "filename": "guillermo-velarde-AubtAb6RsKs-unsplash.jpg",
+        "quality": {
+          "photo_id": "p21",
+          "filename": "guillermo-velarde-AubtAb6RsKs-unsplash.jpg",
+          "sha256": "110ae35ebec36f289483b1f53d18b5983477a1bc91e8c0ab6a0f0e17e79e846d",
+          "valid": true,
+          "width": 3857,
+          "height": 4821,
+          "sharpness": 1101.6,
+          "brightness": 43.3,
+          "dark_pct": 54.7,
+          "bright_pct": 0.2,
+          "quality_score": 92.8,
+          "dhash": "02060ef5e7bcf080",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p21",
+          "is_restaurant_content": true,
+          "category": "drink",
+          "description": "Four cocktails arranged on a dark surface, featuring various glassware and garnishes.",
+          "dish_guess": "assorted cocktails with citrus and floral garnishes",
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 8.5,
+          "brand_fit": 9.0,
+          "mood": "dark moody bar",
+          "dominant_colors": [
+            "black",
+            "amber",
+            "red",
+            "gold"
+          ],
+          "issues": [],
+          "confidence": 0.95
+        },
+        "final_score": 89.1,
+        "status": "candidate",
+        "reject_reason": null,
+        "review_flags": []
+      },
+      {
+        "photo_id": "p24",
+        "filename": "jason-leung-poI7DelFiVA-unsplash.jpg",
+        "quality": {
+          "photo_id": "p24",
+          "filename": "jason-leung-poI7DelFiVA-unsplash.jpg",
+          "sha256": "1f5b2049ae657c8f061f05ef673b14f40053e67437a01ffd3e5bd4439b17b726",
+          "valid": true,
+          "width": 5596,
+          "height": 3731,
+          "sharpness": 3869.6,
+          "brightness": 66.9,
+          "dark_pct": 28.2,
+          "bright_pct": 1.8,
+          "quality_score": 98.2,
+          "dhash": "3e3b7afaab2d7dfc",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p24",
+          "is_restaurant_content": true,
+          "category": "interior",
+          "description": "An upscale modern restaurant interior with dark wooden floors, black leather booths, and warm decorative lighting.",
+          "dish_guess": null,
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 8.0,
+          "brand_fit": 9.0,
+          "mood": "dark moody elegant",
+          "dominant_colors": [
+            "black",
+            "brown",
+            "gold",
+            "white"
+          ],
+          "issues": [],
+          "confidence": 0.95
+        },
+        "final_score": 89.0,
+        "status": "candidate",
+        "reject_reason": null,
+        "review_flags": []
+      },
+      {
+        "photo_id": "p41",
+        "filename": "ronan-PCE0T5i4pDI-unsplash.jpg",
+        "quality": {
+          "photo_id": "p41",
+          "filename": "ronan-PCE0T5i4pDI-unsplash.jpg",
+          "sha256": "e8c254731f3276a2eaac888e5fd5ad6421b974f25b12bb777e426f5d3cbbd3f4",
+          "valid": true,
+          "width": 5819,
+          "height": 3879,
+          "sharpness": 1110.5,
+          "brightness": 96.4,
+          "dark_pct": 0.0,
+          "bright_pct": 0.0,
+          "quality_score": 100.0,
+          "dhash": "95d2f676f0f0f071",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p41",
+          "is_restaurant_content": true,
+          "category": "table_setting",
+          "description": "A long restaurant table set with wine glasses, cutlery, and menus under warm ambient lighting.",
+          "dish_guess": null,
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 8.0,
+          "brand_fit": 8.0,
+          "mood": "elegant moody dining",
+          "dominant_colors": [
+            "white",
+            "gold",
+            "brown",
+            "black"
+          ],
+          "issues": [
+            "visible menus"
+          ],
+          "confidence": 0.9
+        },
+        "final_score": 86.0,
+        "status": "candidate",
+        "reject_reason": null,
+        "review_flags": []
+      },
+      {
+        "photo_id": "p36",
+        "filename": "no-revisions-gA81ZTsql68-unsplash.jpg",
+        "quality": {
+          "photo_id": "p36",
+          "filename": "no-revisions-gA81ZTsql68-unsplash.jpg",
+          "sha256": "480a8cc7a2aab3ced8878ab13ada37019e8c9cce6c71a4598c727e3d54a8936f",
+          "valid": true,
+          "width": 4480,
+          "height": 6720,
+          "sharpness": 2222.3,
+          "brightness": 178.8,
+          "dark_pct": 0.0,
+          "bright_pct": 0.0,
+          "quality_score": 100.0,
+          "dhash": "a000509810131e80",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p36",
+          "is_restaurant_content": true,
+          "category": "drink",
+          "description": "A cocktail garnished with a lime wheel and rosemary sprigs rests on a textured stone surface.",
+          "dish_guess": "cocktail with citrus and herbs",
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 8.0,
+          "brand_fit": 7.0,
+          "mood": "warm inviting cocktail",
+          "dominant_colors": [
+            "amber",
+            "beige",
+            "green",
+            "white"
+          ],
+          "issues": [],
+          "confidence": 0.95
+        },
+        "final_score": 82.5,
+        "status": "candidate",
+        "reject_reason": null,
+        "review_flags": []
+      },
+      {
+        "photo_id": "p35",
+        "filename": "nils-stahl-BCkLxilDvJU-unsplash.jpg",
+        "quality": {
+          "photo_id": "p35",
+          "filename": "nils-stahl-BCkLxilDvJU-unsplash.jpg",
+          "sha256": "a00ebdd0d5bd2acc56c70a2af5454e9e21957ff5c649c2c000cce5acbed86284",
+          "valid": true,
+          "width": 4720,
+          "height": 3147,
+          "sharpness": 625.0,
+          "brightness": 126.8,
+          "dark_pct": 0.0,
+          "bright_pct": 0.2,
+          "quality_score": 99.9,
+          "dhash": "4446434301c0c896",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p35",
+          "is_restaurant_content": true,
+          "category": "table_setting",
+          "description": "A deeply blurred perspective shot of a long finely set dining table in a moody interior.",
+          "dish_guess": null,
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 7.0,
+          "brand_fit": 8.0,
+          "mood": "dreamy candlelit atmosphere",
+          "dominant_colors": [
+            "black",
+            "white",
+            "gold",
+            "brown"
+          ],
+          "issues": [
+            "excessive blur"
+          ],
+          "confidence": 0.85
+        },
+        "final_score": 82.5,
+        "status": "candidate",
+        "reject_reason": null,
+        "review_flags": []
+      },
+      {
+        "photo_id": "p22",
+        "filename": "hybrid-storytellers-ZIVhgpw_82M-unsplash.jpg",
+        "quality": {
+          "photo_id": "p22",
+          "filename": "hybrid-storytellers-ZIVhgpw_82M-unsplash.jpg",
+          "sha256": "14ee6d2ae5b4abe22f43c8bd54a9ad93402cb8057b44a1a63a8ad06c89f50dd8",
+          "valid": true,
+          "width": 3078,
+          "height": 3847,
+          "sharpness": 3487.9,
+          "brightness": 114.7,
+          "dark_pct": 6.5,
+          "bright_pct": 0.6,
+          "quality_score": 99.6,
+          "dhash": "f57fdf0e2f6ff836",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p22",
+          "is_restaurant_content": true,
+          "category": "dish",
+          "description": "A plated grilled steak with roasted potatoes, asparagus, and a side of fries in the background.",
+          "dish_guess": "grilled steak with potatoes and asparagus",
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 7.5,
+          "brand_fit": 6.0,
+          "mood": "appetizing classic hearty",
+          "dominant_colors": [
+            "brown",
+            "green",
+            "white",
+            "yellow"
+          ],
+          "issues": [
+            "cluttered background"
+          ],
+          "confidence": 0.9
+        },
+        "final_score": 77.1,
+        "status": "candidate",
+        "reject_reason": null,
+        "review_flags": [
+          "dish not found on the menu — caption must not name it"
+        ]
+      },
+      {
+        "photo_id": "p08",
+        "filename": "elevate-iv6yNy7oBqQ-unsplash.jpg",
+        "quality": {
+          "photo_id": "p08",
+          "filename": "elevate-iv6yNy7oBqQ-unsplash.jpg",
+          "sha256": "7c8872f7e2148247e8ef3670425c8fd68a9afb56d77ae1330591ccc69d57cb6a",
+          "valid": true,
+          "width": 5304,
+          "height": 7952,
+          "sharpness": 680.6,
+          "brightness": 118.8,
+          "dark_pct": 5.6,
+          "bright_pct": 0.8,
+          "quality_score": 99.5,
+          "dhash": "faaed69fd810bbce",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p08",
+          "is_restaurant_content": true,
+          "category": "chef_kitchen",
+          "description": "A chef in a kitchen carefully plating dishes on a preparation line.",
+          "dish_guess": "plated dishes with seafood and vegetables",
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 7.0,
+          "brand_fit": 6.5,
+          "mood": "busy professional focused",
+          "dominant_colors": [
+            "white",
+            "black",
+            "silver",
+            "brown"
+          ],
+          "issues": [
+            "bright kitchen lighting"
+          ],
+          "confidence": 0.9
+        },
+        "final_score": 77.1,
+        "status": "candidate",
+        "reject_reason": null,
+        "review_flags": []
+      },
+      {
+        "photo_id": "p37",
+        "filename": "pablo-merchan-montes-Orz90t6o0e4-unsplash.jpg",
+        "quality": {
+          "photo_id": "p37",
+          "filename": "pablo-merchan-montes-Orz90t6o0e4-unsplash.jpg",
+          "sha256": "5264ed99d16ee116384bbde99e88bc0b8b0341501e91c27069e6b5e783601a85",
+          "valid": true,
+          "width": 5472,
+          "height": 3648,
+          "sharpness": 408.7,
+          "brightness": 74.2,
+          "dark_pct": 0.0,
+          "bright_pct": 0.0,
+          "quality_score": 97.1,
+          "dhash": "2d0989e44cb1b1c1",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p37",
+          "is_restaurant_content": true,
+          "category": "guests_dining",
+          "description": "A woman smiles with her eyes closed while holding a fork with food at a table with bread and a yellow cup.",
+          "dish_guess": "salad with pasta and vegetables",
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 7.5,
+          "brand_fit": 6.0,
+          "mood": "warm intimate cozy",
+          "dominant_colors": [
+            "brown",
+            "yellow",
+            "black",
+            "orange"
+          ],
+          "issues": [
+            "cluttered background"
+          ],
+          "confidence": 0.9
+        },
+        "final_score": 76.4,
+        "status": "candidate",
+        "reject_reason": null,
+        "review_flags": []
+      },
+      {
+        "photo_id": "p04",
+        "filename": "casey-lee-awj7sRviVXo-unsplash.jpg",
+        "quality": {
+          "photo_id": "p04",
+          "filename": "casey-lee-awj7sRviVXo-unsplash.jpg",
+          "sha256": "b840b5146fd143183e618617c83f63ba93858be186f671090ee3522b71d94450",
+          "valid": true,
+          "width": 2912,
+          "height": 4368,
+          "sharpness": 740.8,
+          "brightness": 112.0,
+          "dark_pct": 22.3,
+          "bright_pct": 0.0,
+          "quality_score": 100.0,
+          "dhash": "089432231965238d",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p04",
+          "is_restaurant_content": true,
+          "category": "dish",
+          "description": "A seared fish fillet served on greens with diced vegetables and a dark sauce in a white bowl.",
+          "dish_guess": "seared fish with greens and vegetables",
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 7.0,
+          "brand_fit": 6.0,
+          "mood": "warm elegant dining",
+          "dominant_colors": [
+            "white",
+            "brown",
+            "green"
+          ],
+          "issues": [
+            "busy background elements"
+          ],
+          "confidence": 0.85
+        },
+        "final_score": 75.5,
+        "status": "candidate",
+        "reject_reason": null,
+        "review_flags": [
+          "dish not found on the menu — caption must not name it"
+        ]
+      },
+      {
+        "photo_id": "p31",
+        "filename": "louis-hansel-rheOvfxOlOA-unsplash.jpg",
+        "quality": {
+          "photo_id": "p31",
+          "filename": "louis-hansel-rheOvfxOlOA-unsplash.jpg",
+          "sha256": "3552136a6d925ba8f2b56547728be3fdebe0da127884e0c4a233793ec4e1c952",
+          "valid": true,
+          "width": 5086,
+          "height": 3390,
+          "sharpness": 499.2,
+          "brightness": 145.5,
+          "dark_pct": 1.1,
+          "bright_pct": 0.0,
+          "quality_score": 100.0,
+          "dhash": "203646225c3cf47f",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p31",
+          "is_restaurant_content": true,
+          "category": "guests_dining",
+          "description": "A guest is cutting a plated dish with dark meat and yellow grains at a restaurant table.",
+          "dish_guess": "dark meat with yellow orzotto and vegetables",
+          "menu_match": "Lamb with Kozani Saffron",
+          "menu_match_evidence": [
+            "dark meat",
+            "bright yellow-orange orzotto",
+            "glossy sauce"
+          ],
+          "aesthetic_score": 7.5,
+          "brand_fit": 5.0,
+          "mood": "warm daytime dining",
+          "dominant_colors": [
+            "yellow",
+            "brown",
+            "white"
+          ],
+          "issues": [
+            "bright lighting",
+            "visible guest hands and clothing"
+          ],
+          "confidence": 0.85
+        },
+        "final_score": 73.8,
+        "status": "candidate",
+        "reject_reason": null,
+        "review_flags": [
+          "menu match 'Lamb with Kozani Saffron' - confirm before the caption names this dish"
+        ]
+      },
+      {
+        "photo_id": "p20",
+        "filename": "georgi-kalaydzhiev--OtDccXrn6U-unsplash.jpg",
+        "quality": {
+          "photo_id": "p20",
+          "filename": "georgi-kalaydzhiev--OtDccXrn6U-unsplash.jpg",
+          "sha256": "e92d73756bd2b9c67e3f1b1b47d1e511ad6b61ce9d9a05a6cb869223f007302c",
+          "valid": true,
+          "width": 7952,
+          "height": 5304,
+          "sharpness": 920.4,
+          "brightness": 41.5,
+          "dark_pct": 10.3,
+          "bright_pct": 0.0,
+          "quality_score": 100.0,
+          "dhash": "b1f1f1d8eaeae1b1",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p20",
+          "is_restaurant_content": true,
+          "category": "chef_kitchen",
+          "description": "A moody restaurant bar counter scene with chefs working in the background and a patron drinking.",
+          "dish_guess": null,
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 6.0,
+          "brand_fit": 5.0,
+          "mood": "dark bustling moody",
+          "dominant_colors": [
+            "black",
+            "brown",
+            "yellow"
+          ],
+          "issues": [
+            "guests faces visible",
+            "cluttered bar"
+          ],
+          "confidence": 0.9
+        },
+        "final_score": 68.5,
+        "status": "candidate",
+        "reject_reason": null,
+        "review_flags": []
+      },
+      {
+        "photo_id": "p03",
+        "filename": "american-heritage-chocolate-vdx5hPQhXFk-unsplash.jpg",
+        "quality": {
+          "photo_id": "p03",
+          "filename": "american-heritage-chocolate-vdx5hPQhXFk-unsplash.jpg",
+          "sha256": "967ca9f6a07e93487180dc24a659f52bcd3788d3fe77ea134e8c339213094576",
+          "valid": true,
+          "width": 5900,
+          "height": 4564,
+          "sharpness": 1342.8,
+          "brightness": 175.4,
+          "dark_pct": 1.1,
+          "bright_pct": 0.0,
+          "quality_score": 100.0,
+          "dhash": "fcae76eeececf8a0",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p03",
+          "is_restaurant_content": true,
+          "category": "dessert",
+          "description": "A frosted cake topped with chocolate glaze drips and chocolate flakes on a white cake stand.",
+          "dish_guess": "layered cake with chocolate drip",
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 7.0,
+          "brand_fit": 4.0,
+          "mood": "clean minimalist sweet",
+          "dominant_colors": [
+            "white",
+            "brown",
+            "black"
+          ],
+          "issues": [
+            "plain studio background"
+          ],
+          "confidence": 0.9
+        },
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "off-brand (brand fit 4/10): A frosted cake topped with chocolate glaze drips and chocolate flakes on a white cake stand.",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p28",
+        "filename": "k8-sWEpcc0Rm0U-unsplash.jpg",
+        "quality": {
+          "photo_id": "p28",
+          "filename": "k8-sWEpcc0Rm0U-unsplash.jpg",
+          "sha256": "1763bbaa7fe30d1a686e5b15a43a2ca5255adf917f2351b50781b5d42cb78bc0",
+          "valid": true,
+          "width": 3215,
+          "height": 4827,
+          "sharpness": 2303.8,
+          "brightness": 81.6,
+          "dark_pct": 8.3,
+          "bright_pct": 0.0,
+          "quality_score": 100.0,
+          "dhash": "cc460a0d3666f0bc",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p28",
+          "is_restaurant_content": true,
+          "category": "guests_dining",
+          "description": "A high-angle overhead shot of a busy restaurant dining room with multiple white-clothed tables.",
+          "dish_guess": null,
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 5.0,
+          "brand_fit": 3.0,
+          "mood": "bright crowded dining",
+          "dominant_colors": [
+            "white",
+            "brown",
+            "black"
+          ],
+          "issues": [
+            "guests faces visible without consent",
+            "crowded tables"
+          ],
+          "confidence": 0.95
+        },
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "off-brand (brand fit 3/10): A high-angle overhead shot of a busy restaurant dining room with multiple white-clothed tables.",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p29",
+        "filename": "kobby-mendez-q54Oxq44MZs-unsplash.jpg",
+        "quality": {
+          "photo_id": "p29",
+          "filename": "kobby-mendez-q54Oxq44MZs-unsplash.jpg",
+          "sha256": "f3c217ce4cbfdabe1fb67226daa2f49dc7e2476d5fb2bb6aeed89ce2ca1333dd",
+          "valid": true,
+          "width": 3360,
+          "height": 4200,
+          "sharpness": 1163.3,
+          "brightness": 131.6,
+          "dark_pct": 1.5,
+          "bright_pct": 0.0,
+          "quality_score": 100.0,
+          "dhash": "e0140a9303334365",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p29",
+          "is_restaurant_content": true,
+          "category": "dessert",
+          "description": "A stack of three glazed donuts topped with chocolate and colorful sprinkles.",
+          "dish_guess": "glazed donuts with sprinkles",
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 6.5,
+          "brand_fit": 2.0,
+          "mood": "playful casual bright",
+          "dominant_colors": [
+            "brown",
+            "white",
+            "multicolor"
+          ],
+          "issues": [
+            "fast food style",
+            "cluttered sprinkles"
+          ],
+          "confidence": 0.95
+        },
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "off-brand (brand fit 2/10): A stack of three glazed donuts topped with chocolate and colorful sprinkles.",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p30",
+        "filename": "louis-hansel--9CjvlbUGhY-unsplash.jpg",
+        "quality": {
+          "photo_id": "p30",
+          "filename": "louis-hansel--9CjvlbUGhY-unsplash.jpg",
+          "sha256": "dbbdf382fc8457b96d213e951793b31bdff036a76afcc80dd10891582492d220",
+          "valid": true,
+          "width": 5184,
+          "height": 3456,
+          "sharpness": 1073.1,
+          "brightness": 155.5,
+          "dark_pct": 0.3,
+          "bright_pct": 0.0,
+          "quality_score": 100.0,
+          "dhash": "f2f6d3d6cec7e7e7",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p30",
+          "is_restaurant_content": true,
+          "category": "guests_dining",
+          "description": "A guest is using a fork and knife to eat a salad with greens and cured meat.",
+          "dish_guess": "salad with greens and cured meat",
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 7.0,
+          "brand_fit": 4.0,
+          "mood": "bright casual dining",
+          "dominant_colors": [
+            "white",
+            "green",
+            "brown"
+          ],
+          "issues": [
+            "bright casual lighting",
+            "guest face obscured awkwardly"
+          ],
+          "confidence": 0.9
+        },
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "off-brand (brand fit 4/10): A guest is using a fork and knife to eat a salad with greens and cured meat.",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p32",
+        "filename": "max-bohme-FdjHeOj8aw4-unsplash.jpg",
+        "quality": {
+          "photo_id": "p32",
+          "filename": "max-bohme-FdjHeOj8aw4-unsplash.jpg",
+          "sha256": "f05f9184ecce212ba89e739933ea4aa1455569601f6914d0a63fceef2be845a0",
+          "valid": true,
+          "width": 5304,
+          "height": 7952,
+          "sharpness": 580.6,
+          "brightness": 117.1,
+          "dark_pct": 0.4,
+          "bright_pct": 0.0,
+          "quality_score": 100.0,
+          "dhash": "c08880182bfb3c7f",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p32",
+          "is_restaurant_content": false,
+          "category": "other",
+          "description": "A cyclist rides down an empty road leading towards a mountain partially covered in clouds.",
+          "dish_guess": null,
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 8.0,
+          "brand_fit": 1.0,
+          "mood": "vast scenic nature",
+          "dominant_colors": [
+            "grey",
+            "green",
+            "brown"
+          ],
+          "issues": [
+            "not restaurant content"
+          ],
+          "confidence": 1.0
+        },
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "not restaurant content: A cyclist rides down an empty road leading towards a mountain partially covered in clouds.",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p33",
+        "filename": "max-bohme-R2JSUAowPF0-unsplash.jpg",
+        "quality": {
+          "photo_id": "p33",
+          "filename": "max-bohme-R2JSUAowPF0-unsplash.jpg",
+          "sha256": "d8f9622d12e50f794414fa13d806dcd565e742eaa4d8ec0c00c6aa994ab7b9f5",
+          "valid": true,
+          "width": 4361,
+          "height": 6542,
+          "sharpness": 6085.6,
+          "brightness": 76.0,
+          "dark_pct": 5.8,
+          "bright_pct": 0.0,
+          "quality_score": 100.0,
+          "dhash": "0026a763e3f15cdc",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p33",
+          "is_restaurant_content": false,
+          "category": "other",
+          "description": "Red wooden buildings sit at the base of dramatic rocky mountains under a cloudy sky.",
+          "dish_guess": null,
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 8.5,
+          "brand_fit": 1.0,
+          "mood": "dramatic Nordic landscape",
+          "dominant_colors": [
+            "red",
+            "grey",
+            "green"
+          ],
+          "issues": [
+            "not restaurant content"
+          ],
+          "confidence": 1.0
+        },
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "not restaurant content: Red wooden buildings sit at the base of dramatic rocky mountains under a cloudy sky.",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p45",
+        "filename": "vinn-koonyosying-vBOxsZrfiCw-unsplash.jpg",
+        "quality": {
+          "photo_id": "p45",
+          "filename": "vinn-koonyosying-vBOxsZrfiCw-unsplash.jpg",
+          "sha256": "bb1199756b2a13d51580668c2e5110f6528166f5b1bbd730240f50e6bf1d16a5",
+          "valid": true,
+          "width": 3888,
+          "height": 2592,
+          "sharpness": 4256.4,
+          "brightness": 104.2,
+          "dark_pct": 12.7,
+          "bright_pct": 0.1,
+          "quality_score": 99.9,
+          "dhash": "fc8cd59e1ef6e0e5",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p45",
+          "is_restaurant_content": true,
+          "category": "dish",
+          "description": "A cluttered spread of various Asian dishes on hot plates, including seafood and shredded cabbage.",
+          "dish_guess": "various grilled dishes and seafood",
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 4.0,
+          "brand_fit": 2.0,
+          "mood": "casual busy meal",
+          "dominant_colors": [
+            "black",
+            "white",
+            "red",
+            "brown"
+          ],
+          "issues": [
+            "cluttered table",
+            "busy composition"
+          ],
+          "confidence": 0.9
+        },
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "off-brand (brand fit 2/10): A cluttered spread of various Asian dishes on hot plates, including seafood and shredded cabbage.",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p02",
+        "filename": "alexandru-bogdan-ghita-UeYkqQh4PoI-unsplash.jpg",
+        "quality": {
+          "photo_id": "p02",
+          "filename": "alexandru-bogdan-ghita-UeYkqQh4PoI-unsplash.jpg",
+          "sha256": "d11182dffa8034157667f6078fd8714983b4bc2646d2b1e76a87efbc94fb35f5",
+          "valid": true,
+          "width": 5000,
+          "height": 3338,
+          "sharpness": 2226.7,
+          "brightness": 87.1,
+          "dark_pct": 0.0,
+          "bright_pct": 0.4,
+          "quality_score": 99.8,
+          "dhash": "3038d098c68b713a",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p02",
+          "is_restaurant_content": true,
+          "category": "dish",
+          "description": "Grilled ribs served on a wooden board alongside sliced tomatoes, fries, pickles, and sauce.",
+          "dish_guess": "bbq ribs with fries and sides",
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 5.0,
+          "brand_fit": 2.0,
+          "mood": "casual pub feast",
+          "dominant_colors": [
+            "brown",
+            "red",
+            "black",
+            "white"
+          ],
+          "issues": [
+            "casual diner style",
+            "heavy presentation"
+          ],
+          "confidence": 0.95
+        },
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "off-brand (brand fit 2/10): Grilled ribs served on a wooden board alongside sliced tomatoes, fries, pickles, and sauce.",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p05",
+        "filename": "diana-diaz-QpE1iJ_usPc-unsplash.jpg",
+        "quality": {
+          "photo_id": "p05",
+          "filename": "diana-diaz-QpE1iJ_usPc-unsplash.jpg",
+          "sha256": "6830892e6180342f55c0772310ea79452977e8347b0a7ddcd8a4ac346c2bc171",
+          "valid": true,
+          "width": 5304,
+          "height": 7952,
+          "sharpness": 1055.3,
+          "brightness": 149.3,
+          "dark_pct": 2.8,
+          "bright_pct": 0.4,
+          "quality_score": 99.8,
+          "dhash": "f0c88e8f63a2aa62",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p05",
+          "is_restaurant_content": true,
+          "category": "guests_dining",
+          "description": "Two guests clinking glasses of cocktails over a wooden table laden with drinks and appetizers.",
+          "dish_guess": "cocktails and appetizers",
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 5.0,
+          "brand_fit": 4.0,
+          "mood": "social lively casual",
+          "dominant_colors": [
+            "red",
+            "brown",
+            "yellow",
+            "black"
+          ],
+          "issues": [
+            "flash photography",
+            "cluttered table"
+          ],
+          "confidence": 0.95
+        },
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "off-brand (brand fit 4/10): Two guests clinking glasses of cocktails over a wooden table laden with drinks and appetizers.",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p38",
+        "filename": "petr-sevcovic-e5Q5vWO55uU-unsplash.jpg",
+        "quality": {
+          "photo_id": "p38",
+          "filename": "petr-sevcovic-e5Q5vWO55uU-unsplash.jpg",
+          "sha256": "173160a32039c315431da80b5624aeabf9afa046e12ddb85551acdb5e5ada50b",
+          "valid": true,
+          "width": 5388,
+          "height": 3592,
+          "sharpness": 741.5,
+          "brightness": 109.7,
+          "dark_pct": 0.0,
+          "bright_pct": 0.7,
+          "quality_score": 99.6,
+          "dhash": "d986666a8ace54e1",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p38",
+          "is_restaurant_content": true,
+          "category": "chef_kitchen",
+          "description": "A smiling chef holding a wrapped sandwich or burger in a bright kitchen setting.",
+          "dish_guess": "wrapped sandwich",
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 5.5,
+          "brand_fit": 3.0,
+          "mood": "casual bright friendly",
+          "dominant_colors": [
+            "white",
+            "black",
+            "brown",
+            "pink"
+          ],
+          "issues": [
+            "casual cafe style",
+            "flash glare"
+          ],
+          "confidence": 0.95
+        },
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "off-brand (brand fit 3/10): A smiling chef holding a wrapped sandwich or burger in a bright kitchen setting.",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p34",
+        "filename": "nate-johnston-ozHMc88WgcI-unsplash.jpg",
+        "quality": {
+          "photo_id": "p34",
+          "filename": "nate-johnston-ozHMc88WgcI-unsplash.jpg",
+          "sha256": "dc9785b85e28d95cb6a70cdbca9a3096b4f4fc38bdfca6aef1e24c9da9ab93c1",
+          "valid": true,
+          "width": 3541,
+          "height": 4426,
+          "sharpness": 899.1,
+          "brightness": 123.2,
+          "dark_pct": 0.2,
+          "bright_pct": 0.9,
+          "quality_score": 99.5,
+          "dhash": "73ccd1a57618cab5",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p34",
+          "is_restaurant_content": true,
+          "category": "guests_dining",
+          "description": "A smiling woman holds up chopsticks with food at a table full of Asian dishes.",
+          "dish_guess": "dumplings and rice bowl",
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 4.0,
+          "brand_fit": 2.0,
+          "mood": "bright casual cheerful",
+          "dominant_colors": [
+            "white",
+            "brown",
+            "red",
+            "black"
+          ],
+          "issues": [
+            "flash photography",
+            "bright casual style",
+            "wrong cuisine type"
+          ],
+          "confidence": 0.95
+        },
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "off-brand (brand fit 2/10): A smiling woman holds up chopsticks with food at a table full of Asian dishes.",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p23",
+        "filename": "jacob-thomas-6jHpcBPw7i8-unsplash.jpg",
+        "quality": {
+          "photo_id": "p23",
+          "filename": "jacob-thomas-6jHpcBPw7i8-unsplash.jpg",
+          "sha256": "213fb04d95c6c8e9acef01ef308ff1e4751542e2e1bbe2916cbe3a2b6056397a",
+          "valid": true,
+          "width": 2304,
+          "height": 2659,
+          "sharpness": 3341.9,
+          "brightness": 130.1,
+          "dark_pct": 3.7,
+          "bright_pct": 1.5,
+          "quality_score": 99.1,
+          "dhash": "00080e0f17070787",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p23",
+          "is_restaurant_content": true,
+          "category": "dessert",
+          "description": "A tall layered chocolate cake topped with cherries and chocolate syrup sits on a white plate.",
+          "dish_guess": "multi-layer chocolate cherry cake",
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 6.0,
+          "brand_fit": 3.0,
+          "mood": "simple homemade sweet",
+          "dominant_colors": [
+            "brown",
+            "red",
+            "white"
+          ],
+          "issues": [
+            "plain background",
+            "not fine dining style"
+          ],
+          "confidence": 0.95
+        },
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "off-brand (brand fit 3/10): A tall layered chocolate cake topped with cherries and chocolate syrup sits on a white plate.",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p39",
+        "filename": "priscilla-du-preez-W3SEyZODn8U-unsplash.jpg",
+        "quality": {
+          "photo_id": "p39",
+          "filename": "priscilla-du-preez-W3SEyZODn8U-unsplash.jpg",
+          "sha256": "f2de77e833a6bd9b3db40f7e0be3bd06842913bdbe8afea14c813b10b42fb139",
+          "valid": true,
+          "width": 5436,
+          "height": 3624,
+          "sharpness": 1134.4,
+          "brightness": 103.4,
+          "dark_pct": 5.1,
+          "bright_pct": 2.3,
+          "quality_score": 98.6,
+          "dhash": "aaa8c88848103119",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p39",
+          "is_restaurant_content": true,
+          "category": "guests_dining",
+          "description": "A crowded restaurant patio features a long table filled with dining guests.",
+          "dish_guess": null,
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 4.0,
+          "brand_fit": 2.0,
+          "mood": "bustling casual social",
+          "dominant_colors": [
+            "brown",
+            "black",
+            "white"
+          ],
+          "issues": [
+            "cluttered tables",
+            "guests' faces visible",
+            "casual crowded scene"
+          ],
+          "confidence": 0.95
+        },
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "off-brand (brand fit 2/10): A crowded restaurant patio features a long table filled with dining guests.",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p43",
+        "filename": "test.jpg",
+        "quality": {
+          "photo_id": "p43",
+          "filename": "test.jpg",
+          "sha256": "1f5b2049ae657c8f061f05ef673b14f40053e67437a01ffd3e5bd4439b17b726",
+          "valid": true,
+          "width": 5596,
+          "height": 3731,
+          "sharpness": 3869.6,
+          "brightness": 66.9,
+          "dark_pct": 28.2,
+          "bright_pct": 1.8,
+          "quality_score": 98.2,
+          "dhash": "3e3b7afaab2d7dfc",
+          "duplicate_of": "jason-leung-poI7DelFiVA-unsplash.jpg",
+          "passed": false,
+          "issues": [
+            "duplicate of jason-leung-poI7DelFiVA-unsplash.jpg"
+          ]
+        },
+        "vision": null,
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "duplicate of jason-leung-poI7DelFiVA-unsplash.jpg",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p44",
+        "filename": "thierry-lemaitre-9tKET3iOYAM-unsplash.jpg",
+        "quality": {
+          "photo_id": "p44",
+          "filename": "thierry-lemaitre-9tKET3iOYAM-unsplash.jpg",
+          "sha256": "faf5eeb9ddd5401acef95545870739f6673aac0967fe7ffa902bd9e8ab51b1f8",
+          "valid": true,
+          "width": 4480,
+          "height": 6720,
+          "sharpness": 1235.2,
+          "brightness": 104.4,
+          "dark_pct": 14.4,
+          "bright_pct": 5.5,
+          "quality_score": 96.7,
+          "dhash": "ee3fadefcfc78fc0",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p44",
+          "is_restaurant_content": false,
+          "category": "other",
+          "description": "A person sitting outdoors on a grassy mountain ridge taking a photograph with a vintage camera.",
+          "dish_guess": null,
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 8.0,
+          "brand_fit": 1.0,
+          "mood": "bright scenic outdoors",
+          "dominant_colors": [
+            "brown",
+            "gold",
+            "black",
+            "green"
+          ],
+          "issues": [
+            "non-restaurant content"
+          ],
+          "confidence": 1.0
+        },
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "not restaurant content: A person sitting outdoors on a grassy mountain ridge taking a photograph with a vintage camera.",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p42",
+        "filename": "s-o-c-i-a-l-c-u-t-32kl7FPz2Gc-unsplash.jpg",
+        "quality": {
+          "photo_id": "p42",
+          "filename": "s-o-c-i-a-l-c-u-t-32kl7FPz2Gc-unsplash.jpg",
+          "sha256": "ff3affeb2f798fb6f1a98ada1fad821ccacf8ff7fc8895fa74824caa006d857d",
+          "valid": true,
+          "width": 4433,
+          "height": 6649,
+          "sharpness": 418.7,
+          "brightness": 157.3,
+          "dark_pct": 0.2,
+          "bright_pct": 3.6,
+          "quality_score": 95.4,
+          "dhash": "4ac9e925c296cb12",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p42",
+          "is_restaurant_content": true,
+          "category": "guests_dining",
+          "description": "Hands using a golden fork and knife to eat a mixed salad dish from a white plate in a bright setting.",
+          "dish_guess": "mixed green salad with dressing",
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 6.5,
+          "brand_fit": 4.0,
+          "mood": "bright casual daylight",
+          "dominant_colors": [
+            "white",
+            "green",
+            "blue",
+            "gold"
+          ],
+          "issues": [
+            "bright casual cafe style",
+            "cluttered foreground"
+          ],
+          "confidence": 0.9
+        },
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "off-brand (brand fit 4/10): Hands using a golden fork and knife to eat a mixed salad dish from a white plate in a bright setting.",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p26",
+        "filename": "jenn-kosar-jrWoDRmhwRY-unsplash.jpg",
+        "quality": {
+          "photo_id": "p26",
+          "filename": "jenn-kosar-jrWoDRmhwRY-unsplash.jpg",
+          "sha256": "64a067f084c6b19f974f38645fe46f70b2b3ac4678b0d7027c394bca74f6ba78",
+          "valid": true,
+          "width": 3218,
+          "height": 4926,
+          "sharpness": 306.8,
+          "brightness": 104.6,
+          "dark_pct": 6.3,
+          "bright_pct": 0.0,
+          "quality_score": 91.9,
+          "dhash": "8352c4b16dd89af0",
+          "duplicate_of": null,
+          "passed": true,
+          "issues": []
+        },
+        "vision": {
+          "photo_id": "p26",
+          "is_restaurant_content": true,
+          "category": "table_setting",
+          "description": "A table filled with multiple casual dishes including a burger with fries, French toast, and a salad.",
+          "dish_guess": "burger with french fries and brunch dishes",
+          "menu_match": null,
+          "menu_match_evidence": [],
+          "aesthetic_score": 5.0,
+          "brand_fit": 3.0,
+          "mood": "casual daylight brunch",
+          "dominant_colors": [
+            "white",
+            "brown",
+            "red",
+            "black"
+          ],
+          "issues": [
+            "cluttered table",
+            "casual cafe style"
+          ],
+          "confidence": 0.9
+        },
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "off-brand (brand fit 3/10): A table filled with multiple casual dishes including a burger with fries, French toast, and a salad.",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p11",
+        "filename": "Gemini_Generated_Image_z12yzgz12yzgz12y (2).jpeg",
+        "quality": {
+          "photo_id": "p11",
+          "filename": "Gemini_Generated_Image_z12yzgz12yzgz12y (2).jpeg",
+          "sha256": "74ffac69eb9703890919c2d11fde747679894d301035680627ce88d9ef7bb700",
+          "valid": true,
+          "width": 1248,
+          "height": 831,
+          "sharpness": 2227.7,
+          "brightness": 111.5,
+          "dark_pct": 0.0,
+          "bright_pct": 0.0,
+          "quality_score": 90.3,
+          "dhash": "525749a4c5615a5a",
+          "duplicate_of": null,
+          "passed": false,
+          "issues": [
+            "low resolution (1248x831, need 1080px short side)"
+          ]
+        },
+        "vision": null,
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "low resolution (1248x831, need 1080px short side)",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p13",
+        "filename": "Gemini_Generated_Image_z12yzgz12yzgz12y (4).jpeg",
+        "quality": {
+          "photo_id": "p13",
+          "filename": "Gemini_Generated_Image_z12yzgz12yzgz12y (4).jpeg",
+          "sha256": "1c94a7981f38865733414d7b18f649e416734b7a6e865912ff6a9a6d86cc7e74",
+          "valid": true,
+          "width": 831,
+          "height": 1248,
+          "sharpness": 751.0,
+          "brightness": 98.4,
+          "dark_pct": 0.0,
+          "bright_pct": 0.0,
+          "quality_score": 90.3,
+          "dhash": "47704cdc98838ac0",
+          "duplicate_of": null,
+          "passed": false,
+          "issues": [
+            "low resolution (831x1248, need 1080px short side)"
+          ]
+        },
+        "vision": null,
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "low resolution (831x1248, need 1080px short side)",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p17",
+        "filename": "Gemini_Generated_Image_z12yzgz12yzgz12y (8).jpeg",
+        "quality": {
+          "photo_id": "p17",
+          "filename": "Gemini_Generated_Image_z12yzgz12yzgz12y (8).jpeg",
+          "sha256": "e7b31d12451f33306d566a4b501e24d9ceeac6fd39f0d573f50925869b98d613",
+          "valid": true,
+          "width": 1248,
+          "height": 831,
+          "sharpness": 1318.1,
+          "brightness": 130.0,
+          "dark_pct": 0.0,
+          "bright_pct": 0.0,
+          "quality_score": 90.3,
+          "dhash": "fffff6e6e21af67f",
+          "duplicate_of": null,
+          "passed": false,
+          "issues": [
+            "low resolution (1248x831, need 1080px short side)"
+          ]
+        },
+        "vision": null,
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "low resolution (1248x831, need 1080px short side)",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p10",
+        "filename": "Gemini_Generated_Image_z12yzgz12yzgz12y (1).jpeg",
+        "quality": {
+          "photo_id": "p10",
+          "filename": "Gemini_Generated_Image_z12yzgz12yzgz12y (1).jpeg",
+          "sha256": "da4574cd32b8f3a31ba3583fe931188cf23a9a1fc6df430a96b8ca18cff126ec",
+          "valid": true,
+          "width": 1248,
+          "height": 831,
+          "sharpness": 1147.3,
+          "brightness": 101.8,
+          "dark_pct": 0.0,
+          "bright_pct": 0.1,
+          "quality_score": 90.2,
+          "dhash": "e5ed978d1c94158f",
+          "duplicate_of": null,
+          "passed": false,
+          "issues": [
+            "low resolution (1248x831, need 1080px short side)"
+          ]
+        },
+        "vision": null,
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "low resolution (1248x831, need 1080px short side)",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p27",
+        "filename": "julie-bounseng-ha_PIsXPbcY-unsplash.jpg",
+        "quality": {
+          "photo_id": "p27",
+          "filename": "julie-bounseng-ha_PIsXPbcY-unsplash.jpg",
+          "sha256": "1e8dec8885b54378b89750c6e159292f482adbe9550a011d24e6491d5672e92c",
+          "valid": true,
+          "width": 1728,
+          "height": 3072,
+          "sharpness": 2551.8,
+          "brightness": 31.9,
+          "dark_pct": 48.4,
+          "bright_pct": 0.0,
+          "quality_score": 89.5,
+          "dhash": "b3b1fbaa78ac4c22",
+          "duplicate_of": null,
+          "passed": false,
+          "issues": [
+            "too dark (brightness 32, 48% black)"
+          ]
+        },
+        "vision": null,
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "too dark (brightness 32, 48% black)",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p12",
+        "filename": "Gemini_Generated_Image_z12yzgz12yzgz12y (3).jpeg",
+        "quality": {
+          "photo_id": "p12",
+          "filename": "Gemini_Generated_Image_z12yzgz12yzgz12y (3).jpeg",
+          "sha256": "83ca549273276042a2eef0b99e445cf5909aaebb2a2ce6a49713b65b5b851a19",
+          "valid": true,
+          "width": 831,
+          "height": 1248,
+          "sharpness": 538.2,
+          "brightness": 37.3,
+          "dark_pct": 12.4,
+          "bright_pct": 0.0,
+          "quality_score": 88.6,
+          "dhash": "432c3c7de8e0f82f",
+          "duplicate_of": null,
+          "passed": false,
+          "issues": [
+            "low resolution (831x1248, need 1080px short side)"
+          ]
+        },
+        "vision": null,
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "low resolution (831x1248, need 1080px short side)",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p16",
+        "filename": "Gemini_Generated_Image_z12yzgz12yzgz12y (7).jpeg",
+        "quality": {
+          "photo_id": "p16",
+          "filename": "Gemini_Generated_Image_z12yzgz12yzgz12y (7).jpeg",
+          "sha256": "9874c3a1252a97c34d92fca0bc7687568d0b168ff999f3d91d72d1f1d28ab76f",
+          "valid": true,
+          "width": 1248,
+          "height": 831,
+          "sharpness": 366.4,
+          "brightness": 94.6,
+          "dark_pct": 5.9,
+          "bright_pct": 0.1,
+          "quality_score": 85.3,
+          "dhash": "081849a296145252",
+          "duplicate_of": null,
+          "passed": false,
+          "issues": [
+            "low resolution (1248x831, need 1080px short side)"
+          ]
+        },
+        "vision": null,
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "low resolution (1248x831, need 1080px short side)",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p18",
+        "filename": "Gemini_Generated_Image_z12yzgz12yzgz12y (9).jpeg",
+        "quality": {
+          "photo_id": "p18",
+          "filename": "Gemini_Generated_Image_z12yzgz12yzgz12y (9).jpeg",
+          "sha256": "667a0ca5e89dac46f7db2b52ee18e458dc8ac71113975724b3af8851ae2d637c",
+          "valid": true,
+          "width": 1248,
+          "height": 831,
+          "sharpness": 2930.0,
+          "brightness": 184.2,
+          "dark_pct": 0.0,
+          "bright_pct": 5.3,
+          "quality_score": 85.2,
+          "dhash": "c7171f1f27d6de77",
+          "duplicate_of": null,
+          "passed": false,
+          "issues": [
+            "low resolution (1248x831, need 1080px short side)"
+          ]
+        },
+        "vision": null,
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "low resolution (1248x831, need 1080px short side)",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p19",
+        "filename": "Gemini_Generated_Image_z12yzgz12yzgz12y.jpeg",
+        "quality": {
+          "photo_id": "p19",
+          "filename": "Gemini_Generated_Image_z12yzgz12yzgz12y.jpeg",
+          "sha256": "7c953c1190d6ce58f179f61e59d5a5dfd39ef06544eba7fcf49037e0667027e1",
+          "valid": true,
+          "width": 832,
+          "height": 1180,
+          "sharpness": 319.9,
+          "brightness": 99.6,
+          "dark_pct": 8.2,
+          "bright_pct": 0.5,
+          "quality_score": 82.7,
+          "dhash": "7b7b3f596f8c8df8",
+          "duplicate_of": null,
+          "passed": false,
+          "issues": [
+            "low resolution (832x1180, need 1080px short side)"
+          ]
+        },
+        "vision": null,
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "low resolution (832x1180, need 1080px short side)",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p15",
+        "filename": "Gemini_Generated_Image_z12yzgz12yzgz12y (6).jpeg",
+        "quality": {
+          "photo_id": "p15",
+          "filename": "Gemini_Generated_Image_z12yzgz12yzgz12y (6).jpeg",
+          "sha256": "1138f557f1392cd0dea56463cce7a0ccd57812259651db3200b6b4704724b4a0",
+          "valid": true,
+          "width": 1315,
+          "height": 736,
+          "sharpness": 326.9,
+          "brightness": 124.7,
+          "dark_pct": 0.0,
+          "bright_pct": 0.0,
+          "quality_score": 82.2,
+          "dhash": "edc5c4703ab67f7b",
+          "duplicate_of": null,
+          "passed": false,
+          "issues": [
+            "low resolution (1315x736, need 1080px short side)"
+          ]
+        },
+        "vision": null,
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "low resolution (1315x736, need 1080px short side)",
+        "review_flags": []
+      },
+      {
+        "photo_id": "p14",
+        "filename": "Gemini_Generated_Image_z12yzgz12yzgz12y (5).jpeg",
+        "quality": {
+          "photo_id": "p14",
+          "filename": "Gemini_Generated_Image_z12yzgz12yzgz12y (5).jpeg",
+          "sha256": "40a145116bde1618a94749624631e71b2bf0cb0e476918f015608d8f169094b0",
+          "valid": true,
+          "width": 1310,
+          "height": 768,
+          "sharpness": 265.8,
+          "brightness": 97.7,
+          "dark_pct": 11.4,
+          "bright_pct": 0.0,
+          "quality_score": 78.8,
+          "dhash": "4d4cf9f1e4e66d66",
+          "duplicate_of": null,
+          "passed": false,
+          "issues": [
+            "low resolution (1310x768, need 1080px short side)"
+          ]
+        },
+        "vision": null,
+        "final_score": 0.0,
+        "status": "rejected",
+        "reject_reason": "low resolution (1310x768, need 1080px short side)",
+        "review_flags": []
+      }
+    ],
+    "errors": [],
+    "status": "completed"
+  },
+  "plan": {
+    "month": "2027-01",
+    "status": "needs_review",
+    "posts": [
+      {
+        "order": 1,
+        "publish_at": "2027-01-05T19:00:00",
+        "photo_id": "p25",
+        "filename": "jay-wennington-N_Y88TWmGwA-unsplash.jpg",
+        "category": "dish",
+        "target_event": "Theophany (Epiphany)",
+        "rationale": "This beautifully plated seafood dish on a candlelit table sets an exquisite tone for celebrating the name days of Epiphany week.",
+        "sources": [
+          "events_calendar > January 2027",
+          "instagram_guidelines > Grid (feed) rules",
+          "instagram_guidelines > Posting cadence",
+          "personas > 1. The Celebrating Couple"
+        ],
+        "review_flags": [
+          "menu match 'Sea Bass Crudo' - confirm before the caption names this dish",
+          "caption failed brand checks: emoji in the first line"
+        ],
+        "caption": "A delicate plate awaits under soft candlelight. Celebrate the name days of Epiphany week with us. Reserve your table — link in bio. 🕯️",
+        "hashtags": [
+          "#ChateauThessaloniki",
+          "#FineDiningGreece",
+          "#Thessaloniki",
+          "#ThessalonikiFood",
+          "#VisitThessaloniki",
+          "#GreeceFood",
+          "#FineDining",
+          "#TastingMenu",
+          "#ModernGreekCuisine",
+          "#GastronomyGreece",
+          "#WinterMenu"
+        ],
+        "caption_sources": [
+          "events_calendar > January 2027",
+          "brand_voice > Tone of voice"
+        ],
+        "caption_issues": [
+          "emoji in the first line"
+        ],
+        "approved": false,
+        "edited": false
+      },
+      {
+        "order": 2,
+        "publish_at": "2027-01-08T13:00:00",
+        "photo_id": "p06",
+        "filename": "dinesh-ramaswamy-p-sEkj6-hAM-unsplash.jpg",
+        "category": "interior",
+        "target_event": "Theme: new beginnings, slow winter evenings, seasonal ingredients, quiet luxury after the holidays.",
+        "rationale": "This sleek interior shot with warm lighting and a bar counter captures the mood of slow winter evenings and new beginnings.",
+        "sources": [
+          "events_calendar > January 2027",
+          "instagram_guidelines > Grid (feed) rules",
+          "instagram_guidelines > Posting cadence",
+          "personas > 1. The Celebrating Couple"
+        ],
+        "review_flags": [
+          "caption failed brand checks: emoji in the first line"
+        ],
+        "caption": "Quiet luxury unfolds in the glow of slow winter evenings. Begin your year with us at the table. Discover our space — link in bio. ✨",
+        "hashtags": [
+          "#ChateauThessaloniki",
+          "#FineDiningGreece",
+          "#Thessaloniki",
+          "#ThessalonikiFood",
+          "#VisitThessaloniki",
+          "#FineDining",
+          "#ChefsTable",
+          "#GastronomyGreece",
+          "#WinterMenu",
+          "#GreekWine"
+        ],
+        "caption_sources": [
+          "events_calendar > January 2027",
+          "brand_voice > Words we use"
+        ],
+        "caption_issues": [
+          "emoji in the first line"
+        ],
+        "approved": false,
+        "edited": false
+      },
+      {
+        "order": 3,
+        "publish_at": "2027-01-12T19:00:00",
+        "photo_id": "p21",
+        "filename": "guillermo-velarde-AubtAb6RsKs-unsplash.jpg",
+        "category": "drink",
+        "target_event": "Vasilopita season",
+        "rationale": "These artisanal cocktails on a dark surface highlight a sophisticated bar experience for guests enjoying a winter night out.",
+        "sources": [
+          "events_calendar > January 2027",
+          "instagram_guidelines > Grid (feed) rules",
+          "instagram_guidelines > Posting cadence",
+          "personas > 1. The Celebrating Couple"
+        ],
+        "review_flags": [
+          "caption failed brand checks: emoji in the first line"
+        ],
+        "caption": "Artisanal pours crafted for a quiet winter evening. Gather your company for a slow ritual this January. Reserve your table — link in bio. 🍷",
+        "hashtags": [
+          "#ChateauThessaloniki",
+          "#FineDiningGreece",
+          "#Thessaloniki",
+          "#ThessalonikiFood",
+          "#VisitThessaloniki",
+          "#GreeceFood",
+          "#FineDining",
+          "#GreekWine",
+          "#WinterMenu"
+        ],
+        "caption_sources": [
+          "events_calendar > January 2027",
+          "brand_voice > Words we use"
+        ],
+        "caption_issues": [
+          "emoji in the first line"
+        ],
+        "approved": false,
+        "edited": false
+      },
+      {
+        "order": 4,
+        "publish_at": "2027-01-15T13:00:00",
+        "photo_id": "p40",
+        "filename": "redcharlie-t-7KEq9M0b0-unsplash.jpg",
+        "category": "chef_kitchen",
+        "target_event": "Theme: new beginnings, slow winter evenings, seasonal ingredients, quiet luxury after the holidays.",
+        "rationale": "This focused chef plating a dish in a dim kitchen portrays culinary craftsmanship and attention to detail for our seasonal menu.",
+        "sources": [
+          "events_calendar > January 2027",
+          "instagram_guidelines > Grid (feed) rules",
+          "instagram_guidelines > Posting cadence",
+          "personas > 1. The Celebrating Couple"
+        ],
+        "review_flags": [
+          "caption failed brand checks: emoji in the first line"
+        ],
+        "caption": "Precision and slow craft shape our seasonal table. Watch the harvest transformed into quiet luxury. Discover more — link in bio. 🌿",
+        "hashtags": [
+          "#ChateauThessaloniki",
+          "#FineDiningGreece",
+          "#Thessaloniki",
+          "#ThessalonikiFood",
+          "#VisitThessaloniki",
+          "#FineDining",
+          "#TastingMenu",
+          "#ChefsTable",
+          "#PlatingArt",
+          "#WinterMenu"
+        ],
+        "caption_sources": [
+          "events_calendar > January 2027",
+          "personas > 3. The Local Food Lover"
+        ],
+        "caption_issues": [
+          "emoji in the first line"
+        ],
+        "approved": false,
+        "edited": false
+      },
+      {
+        "order": 5,
+        "publish_at": "2027-01-19T19:00:00",
+        "photo_id": "p04",
+        "filename": "casey-lee-awj7sRviVXo-unsplash.jpg",
+        "category": "dish",
+        "target_event": "Theme: new beginnings, slow winter evenings, seasonal ingredients, quiet luxury after the holidays.",
+        "rationale": "This elegant seared fish fillet captures the essence of refined dining and fresh seasonal ingredients.",
+        "sources": [
+          "events_calendar > January 2027",
+          "instagram_guidelines > Grid (feed) rules",
+          "instagram_guidelines > Posting cadence",
+          "personas > 1. The Celebrating Couple"
+        ],
+        "review_flags": [
+          "dish not found on the menu — caption must not name it",
+          "caption failed brand checks: emoji in the first line"
+        ],
+        "caption": "Delicate textures served in the warmth of the evening. Experience quiet luxury after the holidays. Reserve your table — link in bio. ✨",
+        "hashtags": [
+          "#ChateauThessaloniki",
+          "#FineDiningGreece",
+          "#Thessaloniki",
+          "#ThessalonikiFood",
+          "#VisitThessaloniki",
+          "#FineDining",
+          "#TastingMenu",
+          "#ModernGreekCuisine",
+          "#PlatingArt",
+          "#WinterMenu"
+        ],
+        "caption_sources": [
+          "events_calendar > January 2027",
+          "brand_voice > Tone of voice"
+        ],
+        "caption_issues": [
+          "emoji in the first line"
+        ],
+        "approved": false,
+        "edited": false
+      },
+      {
+        "order": 6,
+        "publish_at": "2027-01-22T13:00:00",
+        "photo_id": "p24",
+        "filename": "jason-leung-poI7DelFiVA-unsplash.jpg",
+        "category": "interior",
+        "target_event": "Theme: new beginnings, slow winter evenings, seasonal ingredients, quiet luxury after the holidays.",
+        "rationale": "This modern interior with dark wood and warm lighting provides a quiet luxury atmosphere ideal for winter dining.",
+        "sources": [
+          "events_calendar > January 2027",
+          "instagram_guidelines > Grid (feed) rules",
+          "instagram_guidelines > Posting cadence",
+          "personas > 1. The Celebrating Couple"
+        ],
+        "review_flags": [
+          "caption failed brand checks: emoji in the first line"
+        ],
+        "caption": "Dark woods and warm lighting set the winter mood. A quiet ritual awaits for slow January evenings. Discover our tables — link in bio. 🕯️",
+        "hashtags": [
+          "#ChateauThessaloniki",
+          "#FineDiningGreece",
+          "#Thessaloniki",
+          "#ThessalonikiFood",
+          "#VisitThessaloniki",
+          "#FineDining",
+          "#ChefsTable",
+          "#GastronomyGreece",
+          "#WinterMenu"
+        ],
+        "caption_sources": [
+          "events_calendar > January 2027",
+          "brand_voice > Words we use"
+        ],
+        "caption_issues": [
+          "emoji in the first line"
+        ],
+        "approved": false,
+        "edited": false
+      },
+      {
+        "order": 7,
+        "publish_at": "2027-01-26T19:00:00",
+        "photo_id": "p36",
+        "filename": "no-revisions-gA81ZTsql68-unsplash.jpg",
+        "category": "drink",
+        "target_event": "Theme: new beginnings, slow winter evenings, seasonal ingredients, quiet luxury after the holidays.",
+        "rationale": "This cocktail with a rosemary sprig on stone embodies cozy, sophisticated drinks for a memorable evening.",
+        "sources": [
+          "events_calendar > January 2027",
+          "instagram_guidelines > Grid (feed) rules",
+          "instagram_guidelines > Posting cadence",
+          "personas > 1. The Celebrating Couple"
+        ],
+        "review_flags": [
+          "caption failed brand checks: emoji in the first line"
+        ],
+        "caption": "Botanical notes crafted for a slow winter evening. Share a memorable moment across our table. Reserve your evening — link in bio. 🍷",
+        "hashtags": [
+          "#ChateauThessaloniki",
+          "#FineDiningGreece",
+          "#Thessaloniki",
+          "#ThessalonikiFood",
+          "#VisitThessaloniki",
+          "#FineDining",
+          "#GreekWine",
+          "#GastronomyGreece",
+          "#WinterMenu"
+        ],
+        "caption_sources": [
+          "events_calendar > January 2027",
+          "personas > 1. The Celebrating Couple"
+        ],
+        "caption_issues": [
+          "emoji in the first line"
+        ],
+        "approved": false,
+        "edited": false
+      },
+      {
+        "order": 8,
+        "publish_at": "2027-01-29T13:00:00",
+        "photo_id": "p37",
+        "filename": "pablo-merchan-montes-Orz90t6o0e4-unsplash.jpg",
+        "category": "guests_dining",
+        "target_event": "Theme: new beginnings, slow winter evenings, seasonal ingredients, quiet luxury after the holidays.",
+        "rationale": "This intimate guest dining moment reflects the warmth and joy of sharing a special meal together this January.",
+        "sources": [
+          "events_calendar > January 2027",
+          "instagram_guidelines > Grid (feed) rules",
+          "instagram_guidelines > Posting cadence",
+          "personas > 1. The Celebrating Couple"
+        ],
+        "review_flags": [
+          "caption failed brand checks: emoji in the first line"
+        ],
+        "caption": "Joyful moments gathered around the seasonal table. Slow winter evenings find their natural home here. Join us — link in bio. ✨",
+        "hashtags": [
+          "#ChateauThessaloniki",
+          "#FineDiningGreece",
+          "#Thessaloniki",
+          "#ThessalonikiFood",
+          "#VisitThessaloniki",
+          "#GreeceFood",
+          "#FineDining",
+          "#TastingMenu",
+          "#ChefsTable",
+          "#WinterMenu"
+        ],
+        "caption_sources": [
+          "events_calendar > January 2027",
+          "brand_voice > Words we use"
+        ],
+        "caption_issues": [
+          "emoji in the first line"
+        ],
+        "approved": false,
+        "edited": false
+      }
+    ],
+    "warnings": [],
+    "content_gaps": [
+      "No truffle photo available in candidates to support Winter truffle season peak (Celeriac & Truffle course) - team should shoot a truffle dish before mid-January.",
+      "'Theophany (Epiphany)' (06 Jan): post on 05 Jan is only 1 day(s) before (rule: 3-7); no regular slot 3-7 days before - add an extra post or Story around 02 Jan"
+    ],
+    "used_fallback": false,
+    "trace": [
+      {
+        "step": 1,
+        "tool": "get_events_for_month",
+        "args": {},
+        "summary": "events_calendar > January 2027"
+      },
+      {
+        "step": 1,
+        "tool": "search_knowledge_base",
+        "args": {
+          "query": "target audience personas January 2027",
+          "source": "personas"
+        },
+        "summary": "4 hits: personas > 2. The Business Host, personas > 1. The Celebrating Couple, personas > 4. The Visiting Gastro-Tourist, personas > 5. The Gift Giver"
+      },
+      {
+        "step": 1,
+        "tool": "search_knowledge_base",
+        "args": {
+          "source": "instagram_guidelines",
+          "query": "grid rules alternating categories dishes drinks atmosphere people"
+        },
+        "summary": "3 hits: instagram_guidelines > Grid (feed) rules, instagram_guidelines > Hashtags, instagram_guidelines > Posting cadence"
+      },
+      {
+        "step": 1,
+        "tool": "get_photo_candidates",
+        "args": {},
+        "summary": "17 candidates"
+      },
+      {
+        "step": 1,
+        "tool": "get_posting_slots",
+        "args": {},
+        "summary": "8 slots"
+      },
+      {
+        "step": 2,
+        "tool": "check_feed_plan",
+        "args": {
+          "photo_ids": [
+            "p25",
+            "p06",
+            "p21",
+            "p40",
+            "p04",
+            "p24",
+            "p36",
+            "p37"
+          ]
+        },
+        "summary": "ok"
+      },
+      {
+        "step": 3,
+        "tool": "submit_plan",
+        "args": {
+          "content_gaps": [
+            "No truffle photo available in candidates to support Winter truffle season peak (Celeriac & Truffle course) - team should shoot a truffle dish before mid-January."
+          ],
+          "rationales": "['This beautifully plated seafood dish on a candlelit table sets an exquisite tone for celebrating the name days of Epiphany week.', 'This sleek interior shot with warm lighting and a bar counter capt...",
+          "sources": [
+            "events_calendar > January 2027",
+            "personas > 1. The Celebrating Couple",
+            "instagram_guidelines > Grid (feed) rules"
+          ],
+          "photo_ids": [
+            "p25",
+            "p06",
+            "p21",
+            "p40",
+            "p04",
+            "p24",
+            "p36",
+            "p37"
+          ],
+          "target_events": "['Theophany (Epiphany)', 'Theme: new beginnings, slow winter evenings, seasonal ingredients, quiet luxury after the holidays.', 'Vasilopita season', 'Theme: new beginnings, slow winter evenings, seaso..."
+        },
+        "summary": "accepted"
+      }
+    ],
+    "model_calls": 3
+  },
+  "strategy": {
+    "summary": "The January 2027 strategy for CHATEAU focuses on new beginnings, slow winter evenings, and quiet luxury after the holidays. The 8 planned grid posts thoughtfully alternate between dishes, interiors, drinks, and the chef to maintain a warm, dark visual tone. Note that there is no truffle photo available for the mid-January truffle season peak, and the Epiphany post is only one day prior instead of the recommended three to seven days, requiring a new photo shoot and an extra Story around January 2nd.",
+    "audiences": [
+      {
+        "persona": "The Celebrating Couple",
+        "why": "They seek intimacy, a candlelit atmosphere, and a memorable dining experience for their special occasions."
+      },
+      {
+        "persona": "The Local Food Lover",
+        "why": "They follow the gastronomy scene and are interested in novelty, seasonal menus, and behind-the-scenes content."
+      },
+      {
+        "persona": "The Visiting Gastro-Tourist",
+        "why": "They look for an authentic yet refined taste of Northern Greece during their winter city break."
+      }
+    ],
+    "events": [
+      "New Year's Day",
+      "Theophany (Epiphany)",
+      "Vasilopita season",
+      "Winter truffle season peak"
+    ],
+    "goals": [
+      "Highlight slow winter evenings and quiet luxury after the holidays through a consistent warm, dark grid tone.",
+      "Promote seasonal ingredients such as the winter truffle season peak and Vasilopita season.",
+      "Drive user engagement and profile visits through alternating categories of dishes, interiors, drinks, and chef moments."
+    ],
+    "kpis": [
+      "Reach and impressions per post",
+      "Saves and shares",
+      "Profile visits and link-in-bio clicks",
+      "Reservations attributed to Instagram",
+      "Follower growth"
+    ],
+    "content_pillars": [
+      "Dish",
+      "Interior and Atmosphere",
+      "Drink and Wine",
+      "Chef and People"
+    ],
+    "sources_used": [
+      "events_calendar > January 2027",
+      "instagram_guidelines > KPIs to track monthly",
+      "instagram_guidelines > Grid (feed) rules",
+      "brand_voice > Who we are",
+      "personas > 1. The Celebrating Couple",
+      "personas > 3. The Local Food Lover",
+      "personas > 4. The Visiting Gastro-Tourist"
+    ],
+    "month": "2027-01",
+    "todo": [
+      "No truffle photo available in candidates to support Winter truffle season peak (Celeriac & Truffle course) - team should shoot a truffle dish before mid-January.",
+      "'Theophany (Epiphany)' (06 Jan): post on 05 Jan is only 1 day(s) before (rule: 3-7); no regular slot 3-7 days before - add an extra post or Story around 02 Jan",
+      "Post 1 (05 Jan): menu match 'Sea Bass Crudo' - confirm before the caption names this dish",
+      "Post 1 (05 Jan): caption failed brand checks: emoji in the first line",
+      "Post 2 (08 Jan): caption failed brand checks: emoji in the first line",
+      "Post 3 (12 Jan): caption failed brand checks: emoji in the first line",
+      "Post 4 (15 Jan): caption failed brand checks: emoji in the first line",
+      "Post 5 (19 Jan): dish not found on the menu — caption must not name it",
+      "Post 5 (19 Jan): caption failed brand checks: emoji in the first line",
+      "Post 6 (22 Jan): caption failed brand checks: emoji in the first line",
+      "Post 7 (26 Jan): caption failed brand checks: emoji in the first line",
+      "Post 8 (29 Jan): caption failed brand checks: emoji in the first line"
+    ],
+    "todo_done": [],
+    "issues": []
+  },
+  "warnings": [],
+  "errors": [],
+  "model_calls": 6
+}

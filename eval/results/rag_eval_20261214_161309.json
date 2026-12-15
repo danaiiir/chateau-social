@@ -1,0 +1,117 @@
+{
+  "min_score": 0.62,
+  "cases": [
+    {
+      "question": "What events and occasions are in January?",
+      "expected": "events_calendar > January 2027",
+      "best_score": 0.715,
+      "top": "events_calendar > January 2027",
+      "pass": true
+    },
+    {
+      "question": "How much is the Valentine's dinner for two?",
+      "expected": "Special-occasion menus",
+      "best_score": 0.695,
+      "top": "menu > Special-occasion menus",
+      "pass": true
+    },
+    {
+      "question": "slow-cooked lamb with saffron",
+      "expected": "Lamb with Kozani Saffron",
+      "best_score": 0.73,
+      "top": "menu > Winter Tasting Menu (7 courses) \u2014 \u20ac95 per person, wine pairing ",
+      "pass": true
+    },
+    {
+      "question": "How many hashtags should a post have?",
+      "expected": "instagram_guidelines > Hashtags",
+      "best_score": 0.738,
+      "top": "instagram_guidelines > Hashtags",
+      "pass": true
+    },
+    {
+      "question": "Which emojis are we allowed to use?",
+      "expected": "Emoji policy",
+      "best_score": 0.716,
+      "top": "brand_voice > Emoji policy",
+      "pass": true
+    },
+    {
+      "question": "Who are our corporate / business customers?",
+      "expected": "Business Host",
+      "best_score": 0.66,
+      "top": "personas > 2. The Business Host",
+      "pass": true
+    },
+    {
+      "question": "What day and time should we publish posts?",
+      "expected": "Posting cadence",
+      "best_score": 0.718,
+      "top": "instagram_guidelines > Posting cadence",
+      "pass": true
+    },
+    {
+      "question": "Words we must never use in captions",
+      "expected": "Words we avoid",
+      "best_score": 0.724,
+      "top": "brand_voice > Words we avoid",
+      "pass": true
+    },
+    {
+      "question": "cocktail made with Chios mastiha",
+      "expected": "Signature cocktails",
+      "best_score": 0.731,
+      "top": "menu > Signature cocktails",
+      "pass": true
+    },
+    {
+      "question": "When is Clean Monday and what should we offer?",
+      "expected": "March 2027",
+      "best_score": 0.636,
+      "top": "events_calendar > March 2027",
+      "pass": true
+    },
+    {
+      "question": "Which days is the restaurant open?",
+      "expected": "Who we are",
+      "best_score": 0.638,
+      "top": "brand_voice > Who we are",
+      "pass": true
+    },
+    {
+      "question": "What KPIs do we report each month?",
+      "expected": "KPIs",
+      "best_score": 0.707,
+      "top": "instagram_guidelines > KPIs to track monthly",
+      "pass": true
+    },
+    {
+      "question": "Do you have free parking near the restaurant?",
+      "expected": null,
+      "best_score": 0.556,
+      "top": "menu > Notes",
+      "pass": true
+    },
+    {
+      "question": "What is the head chef's name?",
+      "expected": null,
+      "best_score": 0.603,
+      "top": "menu > Winter Tasting Menu (7 courses) \u2014 \u20ac95 per person, wine pairing ",
+      "pass": true
+    },
+    {
+      "question": "How much does a private wedding reception for 150 guests cost?",
+      "expected": null,
+      "best_score": 0.608,
+      "top": "menu > Special-occasion menus",
+      "pass": true
+    },
+    {
+      "question": "Is the restaurant wheelchair accessible?",
+      "expected": null,
+      "best_score": 0.59,
+      "top": "menu > Notes",
+      "pass": true
+    }
+  ]
+}

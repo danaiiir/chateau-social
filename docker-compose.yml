@@ -1,0 +1,36 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: chateau
+      POSTGRES_PASSWORD: chateau        # local development only; on AWS the password comes from Secrets Manager
+      POSTGRES_DB: chateau
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U chateau -d chateau"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  api:
+    build: ./backend
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://chateau:chateau@db:5432/chateau
+      KNOWLEDGE_BASE_DIR: /app/knowledge_base
+      DATA_DIR: /app/data
+    volumes:
+      - ./knowledge_base:/app/knowledge_base:ro
+      - apidata:/app/data
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:
+  apidata:

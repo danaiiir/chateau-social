@@ -1,0 +1,230 @@
+{
+  "month": "2027-01",
+  "status": "needs_review",
+  "posts": [
+    {
+      "order": 1,
+      "publish_at": "2027-01-05T19:00:00",
+      "photo_id": "p25",
+      "filename": "jay-wennington-N_Y88TWmGwA-unsplash.jpg",
+      "category": "dish",
+      "target_event": "Theophany (Epiphany) Name Days (Jan 6)",
+      "rationale": "Post 1 features Sea Bass Crudo ahead of Theophany name day celebrations on Jan 6, appealing to diners looking for an exquisite start to the year.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host"
+      ],
+      "review_flags": [
+        "menu match 'Sea Bass Crudo' - confirm before the caption names this dish"
+      ]
+    },
+    {
+      "order": 2,
+      "publish_at": "2027-01-08T13:00:00",
+      "photo_id": "p06",
+      "filename": "dinesh-ramaswamy-p-sEkj6-hAM-unsplash.jpg",
+      "category": "interior",
+      "target_event": "Theme: Slow winter evenings and quiet luxury",
+      "rationale": "Post 2 highlights the upscale interior and bar counter, supporting the theme of slow winter evenings and quiet luxury after the holidays.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host"
+      ],
+      "review_flags": []
+    },
+    {
+      "order": 3,
+      "publish_at": "2027-01-12T19:00:00",
+      "photo_id": "p21",
+      "filename": "guillermo-velarde-AubtAb6RsKs-unsplash.jpg",
+      "category": "drink",
+      "target_event": "Winter gatherings and cocktail culture",
+      "rationale": "Post 3 showcases craft cocktails to welcome guests for winter gatherings and name-day toasts in early January.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host"
+      ],
+      "review_flags": []
+    },
+    {
+      "order": 4,
+      "publish_at": "2027-01-15T13:00:00",
+      "photo_id": "p40",
+      "filename": "redcharlie-t-7KEq9M0b0-unsplash.jpg",
+      "category": "chef_kitchen",
+      "target_event": "Winter truffle season peak (Mid January)",
+      "rationale": "Post 4 captures a chef plating in the kitchen, highlighting culinary craftsmanship and the seasonal winter truffle focus.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host"
+      ],
+      "review_flags": []
+    },
+    {
+      "order": 5,
+      "publish_at": "2027-01-19T19:00:00",
+      "photo_id": "p04",
+      "filename": "casey-lee-awj7sRviVXo-unsplash.jpg",
+      "category": "dish",
+      "target_event": "Mid-January seasonal ingredients focus",
+      "rationale": "Post 5 presents an elegant seared fish dish, supporting the mid-January winter truffle season peak and seasonal ingredient appreciation.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host"
+      ],
+      "review_flags": [
+        "dish not found on the menu — caption must not name it"
+      ]
+    },
+    {
+      "order": 6,
+      "publish_at": "2027-01-22T13:00:00",
+      "photo_id": "p24",
+      "filename": "jason-leung-poI7DelFiVA-unsplash.jpg",
+      "category": "interior",
+      "target_event": "Theme: Quiet luxury and refined winter dining",
+      "rationale": "Post 6 features the sophisticated restaurant interior, reinforcing the theme of quiet luxury and refined winter dining for executive and couple guests.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host"
+      ],
+      "review_flags": []
+    },
+    {
+      "order": 7,
+      "publish_at": "2027-01-26T19:00:00",
+      "photo_id": "p36",
+      "filename": "no-revisions-gA81ZTsql68-unsplash.jpg",
+      "category": "drink",
+      "target_event": "Winter evenings and gastro-tourist appeal",
+      "rationale": "Post 7 highlights artisanal cocktails on a textured surface, appealing to gastro-tourists and couples enjoying cozy winter evenings.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host"
+      ],
+      "review_flags": []
+    },
+    {
+      "order": 8,
+      "publish_at": "2027-01-29T13:00:00",
+      "photo_id": "p07",
+      "filename": "dmytro-vynohradov-Q3NB2bBslUQ-unsplash.jpg",
+      "category": "guests_dining",
+      "target_event": "Vasilopita season celebration",
+      "rationale": "Post 8 captures guests toasting at a candlelit table, celebrating the Vasilopita season and the cozy, intimate atmosphere at Chateau.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host"
+      ],
+      "review_flags": []
+    }
+  ],
+  "warnings": [],
+  "used_fallback": false,
+  "trace": [
+    {
+      "step": 1,
+      "tool": "get_events_for_month",
+      "args": {},
+      "summary": "events_calendar > January 2027"
+    },
+    {
+      "step": 1,
+      "tool": "search_knowledge_base",
+      "args": {
+        "source": "personas",
+        "query": "target audience personas"
+      },
+      "summary": "4 hits: personas > 2. The Business Host, personas > 5. The Gift Giver, personas > 1. The Celebrating Couple, personas > 4. The Visiting Gastro-Tourist"
+    },
+    {
+      "step": 1,
+      "tool": "search_knowledge_base",
+      "args": {
+        "query": "grid rules instagram guidelines",
+        "source": "instagram_guidelines"
+      },
+      "summary": "4 hits: instagram_guidelines > Grid (feed) rules, instagram_guidelines > Photo quality minimums, instagram_guidelines > Caption rules, instagram_guidelines > Posting cadence"
+    },
+    {
+      "step": 1,
+      "tool": "get_photo_candidates",
+      "args": {},
+      "summary": "17 candidates"
+    },
+    {
+      "step": 1,
+      "tool": "get_posting_slots",
+      "args": {},
+      "summary": "8 slots"
+    },
+    {
+      "step": 2,
+      "tool": "check_feed_plan",
+      "args": {
+        "photo_ids": [
+          "p25",
+          "p06",
+          "p21",
+          "p40",
+          "p04",
+          "p24",
+          "p36",
+          "p07"
+        ]
+      },
+      "summary": "ok"
+    },
+    {
+      "step": 3,
+      "tool": "submit_plan",
+      "args": {
+        "rationales": "['Post 1 features Sea Bass Crudo ahead of Theophany name day celebrations on Jan 6, appealing to diners looking for an exquisite start to the year.', 'Post 2 highlights the upscale interior and bar co...",
+        "target_events": "['Theophany (Epiphany) Name Days (Jan 6)', 'Theme: Slow winter evenings and quiet luxury', 'Winter gatherings and cocktail culture', 'Winter truffle season peak (Mid January)', 'Mid-January seasonal i...",
+        "sources": [
+          "events_calendar > January 2027",
+          "instagram_guidelines > Grid (feed) rules",
+          "instagram_guidelines > Posting cadence",
+          "personas > 1. The Celebrating Couple",
+          "personas > 2. The Business Host"
+        ],
+        "photo_ids": [
+          "p25",
+          "p06",
+          "p21",
+          "p40",
+          "p04",
+          "p24",
+          "p36",
+          "p07"
+        ]
+      },
+      "summary": "accepted"
+    }
+  ],
+  "model_calls": 4
+}

@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+backend/data/
+frontend/node_modules/
+frontend/dist/
+
+# test photos are large (132 MB); see test_photos/README.md for how to get them
+test_photos/*
+!test_photos/README.md

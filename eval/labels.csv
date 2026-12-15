@@ -1,0 +1,46 @@
+filename,expected,reason
+casey-lee-awj7sRviVXo-unsplash.jpg,select,plated fish with wine - fine dining
+jay-wennington-N_Y88TWmGwA-unsplash.jpg,select,plated dish at dinner table
+dmytro-vynohradov-Q3NB2bBslUQ-unsplash.jpg,select,wine toast - moody
+elevate-iv6yNy7oBqQ-unsplash.jpg,select,chef plating
+redcharlie-t-7KEq9M0b0-unsplash.jpg,select,chef at work - dark mood
+engin-akyurt-vUlsoVpTbZs-unsplash.jpg,select,flambe - dramatic low-key
+georgi-kalaydzhiev--OtDccXrn6U-unsplash.jpg,maybe,dark open kitchen
+dinesh-ramaswamy-p-sEkj6-hAM-unsplash.jpg,select,elegant bar / open kitchen
+adrien-olichon-ZgREXhl8ER0-unsplash.jpg,select,moody dining room
+jason-leung-poI7DelFiVA-unsplash.jpg,select,elegant interior
+ronan-PCE0T5i4pDI-unsplash.jpg,select,table setting with glasses
+louis-hansel-rheOvfxOlOA-unsplash.jpg,maybe,guest eating plated dish
+pablo-merchan-montes-Orz90t6o0e4-unsplash.jpg,maybe,guest dining - warm light
+nils-stahl-BCkLxilDvJU-unsplash.jpg,maybe,table setting - shallow focus
+guillermo-velarde-AubtAb6RsKs-unsplash.jpg,select,cocktails - dark dramatic light
+no-revisions-gA81ZTsql68-unsplash.jpg,maybe,cocktail - bright minimal style
+diana-diaz-QpE1iJ_usPc-unsplash.jpg,maybe,cocktails toast - casual
+american-heritage-chocolate-vdx5hPQhXFk-unsplash.jpg,maybe,chocolate cake - bright studio
+jacob-thomas-6jHpcBPw7i8-unsplash.jpg,maybe,layered cake - casual
+kobby-mendez-q54Oxq44MZs-unsplash.jpg,reject,donuts - off-brand
+hybrid-storytellers-ZIVhgpw_82M-unsplash.jpg,maybe,steak with fries - casual styling
+louis-hansel--9CjvlbUGhY-unsplash.jpg,maybe,salad being eaten - bright casual
+petr-sevcovic-e5Q5vWO55uU-unsplash.jpg,maybe,waiter serving - busy background
+s-o-c-i-a-l-c-u-t-32kl7FPz2Gc-unsplash.jpg,maybe,dish with heavy foreground blur
+alexandru-bogdan-ghita-UeYkqQh4PoI-unsplash.jpg,reject,ribs on board - casual BBQ
+jenn-kosar-jrWoDRmhwRY-unsplash.jpg,reject,burger and fries - off-brand
+nate-johnston-ozHMc88WgcI-unsplash.jpg,reject,dim sum portrait - off-brand
+vinn-koonyosying-vBOxsZrfiCw-unsplash.jpg,reject,sizzling plates - off-brand
+priscilla-du-preez-W3SEyZODn8U-unsplash.jpg,reject,crowded casual group
+k8-sWEpcc0Rm0U-unsplash.jpg,reject,busy overhead dining hall
+julie-bounseng-ha_PIsXPbcY-unsplash.jpg,reject,too dark
+max-bohme-FdjHeOj8aw4-unsplash.jpg,reject,not restaurant - road landscape
+max-bohme-R2JSUAowPF0-unsplash.jpg,reject,not restaurant - houses and mountains
+thierry-lemaitre-9tKET3iOYAM-unsplash.jpg,reject,not restaurant - photographer on mountain
+test.jpg,reject,duplicate of jason-leung
+Gemini_Generated_Image_z12yzgz12yzgz12y.jpeg,reject,low resolution
+Gemini_Generated_Image_z12yzgz12yzgz12y (1).jpeg,reject,low resolution
+Gemini_Generated_Image_z12yzgz12yzgz12y (2).jpeg,reject,low resolution + takeaway
+Gemini_Generated_Image_z12yzgz12yzgz12y (3).jpeg,reject,low resolution + ramen
+Gemini_Generated_Image_z12yzgz12yzgz12y (4).jpeg,reject,low resolution
+Gemini_Generated_Image_z12yzgz12yzgz12y (5).jpeg,reject,low resolution
+Gemini_Generated_Image_z12yzgz12yzgz12y (6).jpeg,reject,low resolution
+Gemini_Generated_Image_z12yzgz12yzgz12y (7).jpeg,reject,low resolution
+Gemini_Generated_Image_z12yzgz12yzgz12y (8).jpeg,reject,low resolution
+Gemini_Generated_Image_z12yzgz12yzgz12y (9).jpeg,reject,low resolution + bright breakfast

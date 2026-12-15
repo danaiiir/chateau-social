@@ -1,0 +1,250 @@
+{
+  "month": "2027-01",
+  "status": "needs_review",
+  "posts": [
+    {
+      "order": 1,
+      "publish_at": "2027-01-05T19:00:00",
+      "photo_id": "p25",
+      "filename": "jay-wennington-N_Y88TWmGwA-unsplash.jpg",
+      "category": "dish",
+      "target_event": "Theophany (Epiphany)",
+      "rationale": "Crudo dish posted the day before Epiphany to invite guests for name-day celebrations.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host",
+        "personas > 4. The Visiting Gastro-Tourist",
+        "personas > 5. The Gift Giver"
+      ],
+      "review_flags": [
+        "menu match 'Sea Bass Crudo' - confirm before the caption names this dish"
+      ]
+    },
+    {
+      "order": 2,
+      "publish_at": "2027-01-08T13:00:00",
+      "photo_id": "p06",
+      "filename": "dinesh-ramaswamy-p-sEkj6-hAM-unsplash.jpg",
+      "category": "interior",
+      "target_event": "Theme: new beginnings, slow winter evenings, seasonal ingredients, quiet luxury after the holidays.",
+      "rationale": "Sleek interior shot supporting the new beginnings theme of January.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host",
+        "personas > 4. The Visiting Gastro-Tourist",
+        "personas > 5. The Gift Giver"
+      ],
+      "review_flags": []
+    },
+    {
+      "order": 3,
+      "publish_at": "2027-01-12T19:00:00",
+      "photo_id": "p21",
+      "filename": "guillermo-velarde-AubtAb6RsKs-unsplash.jpg",
+      "category": "drink",
+      "target_event": "Vasilopita season",
+      "rationale": "Cocktail lineup posted during Vasilopita season to highlight our bar program.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host",
+        "personas > 4. The Visiting Gastro-Tourist",
+        "personas > 5. The Gift Giver"
+      ],
+      "review_flags": []
+    },
+    {
+      "order": 4,
+      "publish_at": "2027-01-15T13:00:00",
+      "photo_id": "p40",
+      "filename": "redcharlie-t-7KEq9M0b0-unsplash.jpg",
+      "category": "chef_kitchen",
+      "target_event": "Theme: new beginnings, slow winter evenings, seasonal ingredients, quiet luxury after the holidays.",
+      "rationale": "Chef in the kitchen showcasing kitchen craftsmanship for the winter season.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host",
+        "personas > 4. The Visiting Gastro-Tourist",
+        "personas > 5. The Gift Giver"
+      ],
+      "review_flags": []
+    },
+    {
+      "order": 5,
+      "publish_at": "2027-01-19T19:00:00",
+      "photo_id": "p22",
+      "filename": "hybrid-storytellers-ZIVhgpw_82M-unsplash.jpg",
+      "category": "dish",
+      "target_event": "Theme: new beginnings, slow winter evenings, seasonal ingredients, quiet luxury after the holidays.",
+      "rationale": "Hearty plated dish highlighting slow winter evenings and seasonal dining.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host",
+        "personas > 4. The Visiting Gastro-Tourist",
+        "personas > 5. The Gift Giver"
+      ],
+      "review_flags": [
+        "dish not found on the menu — caption must not name it"
+      ]
+    },
+    {
+      "order": 6,
+      "publish_at": "2027-01-22T13:00:00",
+      "photo_id": "p24",
+      "filename": "jason-leung-poI7DelFiVA-unsplash.jpg",
+      "category": "interior",
+      "target_event": "Theme: new beginnings, slow winter evenings, seasonal ingredients, quiet luxury after the holidays.",
+      "rationale": "Modern restaurant interior capturing quiet luxury and dark moody ambiance.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host",
+        "personas > 4. The Visiting Gastro-Tourist",
+        "personas > 5. The Gift Giver"
+      ],
+      "review_flags": []
+    },
+    {
+      "order": 7,
+      "publish_at": "2027-01-26T19:00:00",
+      "photo_id": "p36",
+      "filename": "no-revisions-gA81ZTsql68-unsplash.jpg",
+      "category": "drink",
+      "target_event": "Theme: new beginnings, slow winter evenings, seasonal ingredients, quiet luxury after the holidays.",
+      "rationale": "Single cocktail on stone supporting the slow winter evenings theme.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host",
+        "personas > 4. The Visiting Gastro-Tourist",
+        "personas > 5. The Gift Giver"
+      ],
+      "review_flags": []
+    },
+    {
+      "order": 8,
+      "publish_at": "2027-01-29T13:00:00",
+      "photo_id": "p31",
+      "filename": "louis-hansel-rheOvfxOlOA-unsplash.jpg",
+      "category": "guests_dining",
+      "target_event": "Vasilopita season",
+      "rationale": "Guest enjoying a dining experience during Vasilopita season and new beginnings.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host",
+        "personas > 4. The Visiting Gastro-Tourist",
+        "personas > 5. The Gift Giver"
+      ],
+      "review_flags": [
+        "menu match 'Lamb with Kozani Saffron' - confirm before the caption names this dish"
+      ]
+    }
+  ],
+  "warnings": [],
+  "content_gaps": [
+    "No candidate photo for winter truffle / Celeriac & Truffle course; shoot before mid-January.",
+    "'Theophany (Epiphany)' post on 05 Jan is only 1 day(s) before the event (rule: 3-7 days)",
+    "'Theophany (Epiphany)' (06 Jan): no regular posting slot 3-7 days before - add an extra post or Story"
+  ],
+  "used_fallback": false,
+  "trace": [
+    {
+      "step": 1,
+      "tool": "get_events_for_month",
+      "args": {},
+      "summary": "events_calendar > January 2027"
+    },
+    {
+      "step": 2,
+      "tool": "search_knowledge_base",
+      "args": {
+        "query": "target audience personas",
+        "source": "personas"
+      },
+      "summary": "4 hits: personas > 2. The Business Host, personas > 5. The Gift Giver, personas > 1. The Celebrating Couple, personas > 4. The Visiting Gastro-Tourist"
+    },
+    {
+      "step": 2,
+      "tool": "search_knowledge_base",
+      "args": {
+        "source": "instagram_guidelines",
+        "query": "grid rules instagram guidelines category alternating"
+      },
+      "summary": "4 hits: instagram_guidelines > Grid (feed) rules, instagram_guidelines > Posting cadence, instagram_guidelines > Photo quality minimums, instagram_guidelines > Hashtags"
+    },
+    {
+      "step": 3,
+      "tool": "get_photo_candidates",
+      "args": {},
+      "summary": "17 candidates"
+    },
+    {
+      "step": 3,
+      "tool": "get_posting_slots",
+      "args": {},
+      "summary": "8 slots"
+    },
+    {
+      "step": 4,
+      "tool": "check_feed_plan",
+      "args": {
+        "photo_ids": [
+          "p25",
+          "p06",
+          "p21",
+          "p40",
+          "p22",
+          "p24",
+          "p36",
+          "p31"
+        ]
+      },
+      "summary": "ok"
+    },
+    {
+      "step": 5,
+      "tool": "submit_plan",
+      "args": {
+        "sources": "['events_calendar > January 2027', 'instagram_guidelines > Grid (feed) rules', 'instagram_guidelines > Posting cadence', 'personas > 1. The Celebrating Couple', 'personas > 2. The Business Host', 'per...",
+        "content_gaps": [
+          "No candidate photo for winter truffle / Celeriac & Truffle course; shoot before mid-January."
+        ],
+        "rationales": "['Crudo dish posted the day before Epiphany to invite guests for name-day celebrations.', 'Sleek interior shot supporting the new beginnings theme of January.', 'Cocktail lineup posted during Vasilopi...",
+        "photo_ids": [
+          "p25",
+          "p06",
+          "p21",
+          "p40",
+          "p22",
+          "p24",
+          "p36",
+          "p31"
+        ],
+        "target_events": "['Theophany (Epiphany)', 'Theme: new beginnings, slow winter evenings, seasonal ingredients, quiet luxury after the holidays.', 'Vasilopita season', 'Theme: new beginnings, slow winter evenings, seaso..."
+      },
+      "summary": "accepted"
+    }
+  ],
+  "model_calls": 5
+}

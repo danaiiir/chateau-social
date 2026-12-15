@@ -1,0 +1,236 @@
+{
+  "month": "2027-01",
+  "status": "needs_review",
+  "posts": [
+    {
+      "order": 1,
+      "publish_at": "2027-01-05T19:00:00",
+      "photo_id": "p25",
+      "filename": "jay-wennington-N_Y88TWmGwA-unsplash.jpg",
+      "category": "dish",
+      "target_event": "New Year / Theme: Quiet luxury after the holidays",
+      "rationale": "A candlelit table with a plated crudo dish highlights the beginning of the new year and quiet luxury after the holidays.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host"
+      ],
+      "review_flags": [
+        "menu match 'Sea Bass Crudo' - confirm before the caption names this dish"
+      ]
+    },
+    {
+      "order": 2,
+      "publish_at": "2027-01-08T13:00:00",
+      "photo_id": "p06",
+      "filename": "dinesh-ramaswamy-p-sEkj6-hAM-unsplash.jpg",
+      "category": "interior",
+      "target_event": "Theme: Slow winter evenings and new beginnings",
+      "rationale": "Sleek dark bar counter and open kitchen interior captures the winter theme of slow, warm evenings and new beginnings.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host"
+      ],
+      "review_flags": []
+    },
+    {
+      "order": 3,
+      "publish_at": "2027-01-12T19:00:00",
+      "photo_id": "p21",
+      "filename": "guillermo-velarde-AubtAb6RsKs-unsplash.jpg",
+      "category": "drink",
+      "target_event": "Theophany (Epiphany) / Name day for Fotis/Fotini (6 Jan)",
+      "rationale": "Four cocktails arranged on a dark surface support the Epiphany name day celebrations for Fotis/Fotini on January 6th.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host"
+      ],
+      "review_flags": []
+    },
+    {
+      "order": 4,
+      "publish_at": "2027-01-15T13:00:00",
+      "photo_id": "p40",
+      "filename": "redcharlie-t-7KEq9M0b0-unsplash.jpg",
+      "category": "chef_kitchen",
+      "target_event": "Theme: Seasonal ingredients and craft",
+      "rationale": "A chef plating in a dimly lit kitchen represents the artisan craft behind our January seasonal menus.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host"
+      ],
+      "review_flags": []
+    },
+    {
+      "order": 5,
+      "publish_at": "2027-01-19T19:00:00",
+      "photo_id": "p04",
+      "filename": "casey-lee-awj7sRviVXo-unsplash.jpg",
+      "category": "dish",
+      "target_event": "Theme: Seasonal ingredients / Mid-January",
+      "rationale": "A seared fish fillet in a white bowl supports the seasonal ingredients theme for mid-January.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host"
+      ],
+      "review_flags": [
+        "dish not found on the menu — caption must not name it"
+      ]
+    },
+    {
+      "order": 6,
+      "publish_at": "2027-01-22T13:00:00",
+      "photo_id": "p24",
+      "filename": "jason-leung-poI7DelFiVA-unsplash.jpg",
+      "category": "interior",
+      "target_event": "Theme: Slow winter evenings",
+      "rationale": "Upscale restaurant interior with dark wooden floors and warm lighting fits the slow winter evening theme.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host"
+      ],
+      "review_flags": []
+    },
+    {
+      "order": 7,
+      "publish_at": "2027-01-26T19:00:00",
+      "photo_id": "p36",
+      "filename": "no-revisions-gA81ZTsql68-unsplash.jpg",
+      "category": "drink",
+      "target_event": "Theme: Quiet luxury and winter relaxation",
+      "rationale": "A cocktail with lime and rosemary on textured stone highlights winter relaxation and quiet luxury.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host"
+      ],
+      "review_flags": []
+    },
+    {
+      "order": 8,
+      "publish_at": "2027-01-29T13:00:00",
+      "photo_id": "p07",
+      "filename": "dmytro-vynohradov-Q3NB2bBslUQ-unsplash.jpg",
+      "category": "guests_dining",
+      "target_event": "Vasilopita season / All January",
+      "rationale": "Guests toasting with wine at a dimly lit table supports the Vasilopita season tradition of cutting the cake for guests.",
+      "sources": [
+        "events_calendar > January 2027",
+        "instagram_guidelines > Grid (feed) rules",
+        "instagram_guidelines > Posting cadence",
+        "personas > 1. The Celebrating Couple",
+        "personas > 2. The Business Host"
+      ],
+      "review_flags": []
+    }
+  ],
+  "warnings": [],
+  "content_gaps": [
+    "No truffle photo available in candidates to highlight the mid-January Winter truffle season peak."
+  ],
+  "used_fallback": false,
+  "trace": [
+    {
+      "step": 1,
+      "tool": "get_events_for_month",
+      "args": {},
+      "summary": "events_calendar > January 2027"
+    },
+    {
+      "step": 1,
+      "tool": "search_knowledge_base",
+      "args": {
+        "source": "personas",
+        "query": "target audience personas"
+      },
+      "summary": "4 hits: personas > 2. The Business Host, personas > 5. The Gift Giver, personas > 1. The Celebrating Couple, personas > 4. The Visiting Gastro-Tourist"
+    },
+    {
+      "step": 1,
+      "tool": "search_knowledge_base",
+      "args": {
+        "query": "grid rules instagram guidelines",
+        "source": "instagram_guidelines"
+      },
+      "summary": "4 hits: instagram_guidelines > Grid (feed) rules, instagram_guidelines > Photo quality minimums, instagram_guidelines > Caption rules, instagram_guidelines > Posting cadence"
+    },
+    {
+      "step": 1,
+      "tool": "get_photo_candidates",
+      "args": {},
+      "summary": "17 candidates"
+    },
+    {
+      "step": 1,
+      "tool": "get_posting_slots",
+      "args": {},
+      "summary": "8 slots"
+    },
+    {
+      "step": 2,
+      "tool": "check_feed_plan",
+      "args": {
+        "photo_ids": [
+          "p25",
+          "p06",
+          "p21",
+          "p40",
+          "p04",
+          "p24",
+          "p36",
+          "p07"
+        ]
+      },
+      "summary": "ok"
+    },
+    {
+      "step": 3,
+      "tool": "submit_plan",
+      "args": {
+        "rationales": "['A candlelit table with a plated crudo dish highlights the beginning of the new year and quiet luxury after the holidays.', 'Sleek dark bar counter and open kitchen interior captures the winter theme...",
+        "content_gaps": [
+          "No truffle photo available in candidates to highlight the mid-January Winter truffle season peak."
+        ],
+        "target_events": "['New Year / Theme: Quiet luxury after the holidays', 'Theme: Slow winter evenings and new beginnings', 'Theophany (Epiphany) / Name day for Fotis/Fotini (6 Jan)', 'Theme: Seasonal ingredients and cra...",
+        "sources": [
+          "events_calendar > January 2027",
+          "instagram_guidelines > Grid (feed) rules",
+          "instagram_guidelines > Posting cadence",
+          "personas > 1. The Celebrating Couple",
+          "personas > 2. The Business Host"
+        ],
+        "photo_ids": [
+          "p25",
+          "p06",
+          "p21",
+          "p40",
+          "p04",
+          "p24",
+          "p36",
+          "p07"
+        ]
+      },
+      "summary": "accepted"
+    }
+  ],
+  "model_calls": 3
+}
