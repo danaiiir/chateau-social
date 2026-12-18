@@ -53,6 +53,10 @@ Secrets Manager → **Store a new secret** →
 - Secret name: **`chateau/gemini`** (exactly this)
 - Leave rotation off → Store.
 
+**If your user is not allowed to create secrets** ("not authorized to perform: secretsmanager:CreateSecret",
+common on course or company accounts): skip this step. After the server is running you save the key on
+the server instead (step 6). It is stored in `/opt/chateau-social/.env`, readable by root only, never in Git.
+
 ### 3. IAM role for the server
 IAM → **Roles** → Create role →
 - Trusted entity: **AWS service**, use case **EC2** → Next
@@ -87,6 +91,14 @@ EC2 → Instances → select `chateau-social` → copy **Public IPv4 address** �
 (http, not https). Check `http://<IP>/api/health`: `"status": "ok"`, `"api_key_set": true`.
 
 The database starts empty: upload 10+ photos on the start page to make the first plan.
+
+### 6. Only if you skipped Secrets Manager: save the key on the server
+EC2 → select the instance → **Connect** → **Session Manager** → Connect, then run:
+```
+sudo bash /opt/chateau-social/infra/set-key.sh
+```
+Paste the key when asked (it is not shown while typing) and press Enter. After about 30 seconds
+`http://<IP>/api/health` shows `"api_key_set": true`.
 
 ---
 

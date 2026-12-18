@@ -31,12 +31,14 @@ if [ ! -d "$APP_DIR/.git" ]; then
 fi
 cd "$APP_DIR"
 
-# Settings for docker-compose.prod.yml (random database password; no API key here)
+# Settings for docker-compose.prod.yml (random database password). The Gemini key is added afterwards
+# with infra/set-key.sh, or read from Secrets Manager if the account allows creating the secret.
 if [ ! -f .env ]; then
   cat > .env <<ENV
 DB_PASSWORD=$(openssl rand -hex 16)
 AWS_REGION=${AWS_REGION}
 AWS_SECRET_ID=${SECRET_ID}
+GEMINI_API_KEY=
 ENV
   chmod 600 .env
 fi
