@@ -157,7 +157,20 @@ Gemini calls are on the free tier.
 
 | Symptom | Check |
 |---|---|
-| Page does not load after 15 minutes | Security group allows HTTP from your current IP; `cloud-init-output.log` for errors |
+| Page does not load after 15 minutes (timeout) | Security group allows HTTP from your current **IPv4** address. "My IP" can fill in an IPv6 address (e.g. `2a02:...`); the site is reached over IPv4, so set the source to `<your IPv4>/32`. Then `cloud-init-output.log` for errors |
+| Session Manager: "not authorized to perform: ssm:StartSession" | Restricted account. Launch with a key pair, add an SSH rule for your IPv4 address, connect with `ssh -i chateau-social-key.pem ec2-user@<IP>` (on Windows first restrict the key file: `icacls key.pem /inheritance:r` and `icacls key.pem /grant:r "$($env:USERNAME):(R)"`), run the commands there, then remove the SSH rule |
 | `api_key_set: false` in /api/health | Secret name is exactly `chateau/gemini` in eu-central-1; inline policy attached; hop limit 2; then `sudo docker compose -f docker-compose.prod.yml restart app` |
 | Build stops with "killed" | Instance type is t3.small (not micro); swap was created (`free -h`) |
 | No logs in CloudWatch | Inline policy includes the `logs:*` actions; region matches |
+
+## Deployment log (first deployment, 18 Dec 2026)
+
+- Account restrictions: `secretsmanager:CreateSecret` and `ssm:StartSession` not allowed for the IAM user;
+  IAM role creation allowed. Used the fallback: Gemini key saved on the server with `infra/set-key.sh`,
+  access over SSH (key pair, port 22 from one IPv4 address, removed afterwards).
+- Bug found: the first user-data script stopped at the Buildx version lookup (`curl | grep -m1` gave curl
+  exit 23 under `set -o pipefail`). Fixed by downloading the JSON to a file first; remaining steps run by hand.
+- The launch wizard's "My IP" created an IPv6 HTTP rule; the site timed out over IPv4 until the rule was
+  changed to the IPv4 address.
+- Result: image built on the instance in 44 s; `app` and `db` containers healthy; logs in CloudWatch
+  `/chateau-social`; app reachable at `http://<public IP>`.
