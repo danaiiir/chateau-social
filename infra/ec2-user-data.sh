@@ -21,7 +21,9 @@ systemctl enable --now docker
 PLUGINS=/usr/local/lib/docker/cli-plugins
 mkdir -p "$PLUGINS"
 curl -fsSL "https://github.com/docker/compose/releases/latest/download/docker-compose-linux-$(uname -m)" -o "$PLUGINS/docker-compose"
-BUILDX=$(curl -fsSL https://api.github.com/repos/docker/buildx/releases/latest | grep -m1 '"tag_name"' | cut -d'"' -f4)
+# download first, then read: piping curl into "grep -m1" makes curl fail (exit 23) and stops the script
+curl -fsSL https://api.github.com/repos/docker/buildx/releases/latest -o /tmp/buildx.json
+BUILDX=$(grep -m1 '"tag_name"' /tmp/buildx.json | cut -d'"' -f4)
 curl -fsSL "https://github.com/docker/buildx/releases/download/${BUILDX}/buildx-${BUILDX}.linux-amd64" -o "$PLUGINS/docker-buildx"
 chmod +x "$PLUGINS/docker-compose" "$PLUGINS/docker-buildx"
 
