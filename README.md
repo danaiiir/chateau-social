@@ -56,7 +56,8 @@ flowchart LR
 - **OpenCV / Pillow**: free, deterministic checks before any paid or rate-limited model call.
 - **Postgres + pgvector**: one database for runs and embeddings.
 - **React + Vite**: the review interface.
-- **Docker Compose**: database locally, API container for deployment.
+- **Docker Compose**: database locally; app + database on EC2.
+- **AWS**: EC2, IAM, Secrets Manager, CloudWatch Logs, Systems Manager.
 
 A run uses about 8 Gemini requests: photo descriptions are cached by file hash, so re-runs only pay for
 planning and writing.
@@ -116,6 +117,20 @@ python -m scripts.eval_rag                            # retrieval: 12 answerable
 Every prompt and threshold change, with the reason and the measured effect, is recorded in
 [`eval/prompt_log.md`](eval/prompt_log.md). Raw results are in `eval/results/`.
 
+## Deployment (AWS)
+
+Production runs on one EC2 instance (t3.small, Amazon Linux 2023) with Docker Compose: one container
+serves the API and the built frontend on port 80, a second runs Postgres + pgvector.
+
+- **Secrets Manager** holds the Gemini key; the app reads it through the instance's **IAM role**
+  (the role can only read that secret and write its logs).
+- **CloudWatch Logs** collects the container logs (`/chateau-social`).
+- **Security group** allows HTTP from the owner's IP only; no SSH (Session Manager instead).
+- About **$24/month** always on (about $0.80/day), less when the instance is stopped between demos.
+
+Step-by-step guide, cost estimate and teardown: [`docs/DEPLOY_AWS.md`](docs/DEPLOY_AWS.md).
+Files: `Dockerfile`, `docker-compose.prod.yml`, `infra/`.
+
 ## Known limitations
 
 - A vision model cannot know whether a dish is really Chateau's: menu matches are always flagged for
@@ -142,5 +157,9 @@ backend/
 frontend/                React + Vite app
 knowledge_base/          brand voice, menu, events, personas, Instagram guidelines
 eval/                    labels, prompt log, results
-docker-compose.yml
+infra/                   EC2 user data, update script, IAM policy
+docs/DEPLOY_AWS.md       AWS deployment guide
+Dockerfile               production image (frontend build + API)
+docker-compose.yml       local database
+docker-compose.prod.yml  production (EC2)
 ```

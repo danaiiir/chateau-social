@@ -1,6 +1,7 @@
 """Central configuration. All values come from environment variables (.env)."""
 from __future__ import annotations
 
+import logging
 import os
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -22,10 +23,33 @@ def _env(name: str, default: str) -> str:
     return value if value not in (None, "") else default
 
 
+def _gemini_key() -> str:
+    """GEMINI_API_KEY from the environment (.env locally) or, on AWS, from Secrets Manager.
+    On EC2 set AWS_SECRET_ID; the instance's IAM role gives access, so no key is stored on disk."""
+    key = _env("GEMINI_API_KEY", "")
+    secret_id = _env("AWS_SECRET_ID", "")
+    if key or not secret_id:
+        return key
+    try:
+        import json
+
+        import boto3
+
+        value = boto3.client("secretsmanager", region_name=_env("AWS_REGION", "eu-central-1")) \
+            .get_secret_value(SecretId=secret_id)["SecretString"]
+        try:
+            return json.loads(value).get("GEMINI_API_KEY", "")
+        except json.JSONDecodeError:
+            return value.strip()
+    except Exception as exc:  # noqa: BLE001 — the app starts; /api/health shows the key is missing
+        logging.getLogger(__name__).error("Could not read secret %s: %s", secret_id, exc)
+        return ""
+
+
 @dataclass(frozen=True)
 class Settings:
     # --- Gemini ---
-    gemini_api_key: str = field(default_factory=lambda: _env("GEMINI_API_KEY", ""))
+    gemini_api_key: str = field(default_factory=_gemini_key)
     gemini_model: str = field(default_factory=lambda: _env("GEMINI_MODEL", "gemini-3.5-flash-lite"))
     gemini_model_quality: str = field(default_factory=lambda: _env("GEMINI_MODEL_QUALITY", "gemini-3.8-flash"))
     embedding_model: str = field(default_factory=lambda: _env("EMBEDDING_MODEL", "gemini-embedding-001"))
@@ -37,6 +61,9 @@ class Settings:
         default_factory=lambda: _env("DATABASE_URL", "postgresql://chateau:chateau@localhost:5432/chateau")
     )
     data_dir: Path = field(default_factory=lambda: Path(_env("DATA_DIR", str(BACKEND_DIR / "data"))))
+    frontend_dist: Path = field(
+        default_factory=lambda: Path(_env("FRONTEND_DIST", str(REPO_DIR / "frontend" / "dist")))
+    )
     knowledge_base_dir: Path = field(
         default_factory=lambda: Path(_env("KNOWLEDGE_BASE_DIR", str(REPO_DIR / "knowledge_base")))
     )

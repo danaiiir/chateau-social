@@ -1,0 +1,54 @@
+# Production on AWS EC2: the app (API + frontend) on port 80 and Postgres with pgvector.
+# Started by infra/ec2-user-data.sh. Variables come from /opt/chateau-social/.env (created there):
+#   DB_PASSWORD (random), AWS_REGION, AWS_SECRET_ID
+# The Gemini key is read from AWS Secrets Manager by the app (EC2 IAM role), never stored on disk.
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: chateau
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD in .env}
+      POSTGRES_DB: chateau
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U chateau -d chateau"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+    logging:                      # container logs go to CloudWatch Logs, group /chateau-social
+      driver: awslogs
+      options:
+        awslogs-region: ${AWS_REGION:-eu-central-1}
+        awslogs-group: /chateau-social
+        awslogs-create-group: "true"
+        awslogs-stream: db
+    # no "ports": the database is only reachable from the app container
+
+  app:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://chateau:${DB_PASSWORD}@db:5432/chateau
+      AWS_REGION: ${AWS_REGION:-eu-central-1}
+      AWS_SECRET_ID: ${AWS_SECRET_ID:-chateau/gemini}
+    ports:
+      - "80:8000"
+    volumes:
+      - appdata:/app/data
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+    logging:                      # container logs go to CloudWatch Logs, group /chateau-social
+      driver: awslogs
+      options:
+        awslogs-region: ${AWS_REGION:-eu-central-1}
+        awslogs-group: /chateau-social
+        awslogs-create-group: "true"
+        awslogs-stream: app
+
+volumes:
+  pgdata:
+  appdata:

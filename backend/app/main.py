@@ -247,6 +247,6 @@ def edit_todo(run_id: str, index: int, body: TodoUpdate):
 
 
 # ------------------------------------------------------------------ built frontend (production)
-_dist = REPO_DIR / "frontend" / "dist"
+_dist = settings.frontend_dist
 if _dist.is_dir():
     app.mount("/", StaticFiles(directory=_dist, html=True), name="frontend")
